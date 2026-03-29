@@ -2,6 +2,15 @@ import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import GoogleAuthButton from './GoogleAuth';
 
+// 🔍 DEBUG: Check environment variables
+console.log('=== SCHEDY DEBUG INFO ===');
+console.log('API URL:', process.env.REACT_APP_API_URL);
+console.log('Google Client ID:', process.env.REACT_APP_GOOGLE_CLIENT_ID);
+console.log('Google Client ID exists:', !!process.env.REACT_APP_GOOGLE_CLIENT_ID);
+console.log('Environment:', process.env.NODE_ENV);
+console.log('========================');
+
+
 const Login = () => {
   const [formData, setFormData] = useState({
     email: '',
