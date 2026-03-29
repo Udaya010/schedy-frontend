@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://schedy.com.au/sitemap.xml
+
+# Block admin and API routes
+Disallow: /admin
+Disallow: /provider/dashboard
+Disallow: /api/

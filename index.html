@@ -1,0 +1,3048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schedy – Book Appointments Effortlessly in Sydney</title>
+
+<!-- ── SEO ── -->
+<meta name="description" content="Schedy makes appointment booking effortless across Sydney. Book salons, fitness trainers, health professionals, tutors, consultants and home services in seconds.">
+<meta name="keywords" content="appointment booking Sydney, book appointments online, salon booking, fitness trainer Sydney, health wellness booking Sydney, tutor booking">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Schedy Pty Ltd">
+<meta name="geo.region" content="AU-NSW">
+<meta name="geo.placename" content="Sydney">
+<link rel="canonical" href="https://schedy.com.au">
+
+<!-- ── Open Graph ── -->
+<meta property="og:title" content="Schedy – Book Appointments Effortlessly">
+<meta property="og:description" content="Find and book top-rated services across Sydney in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://schedy.com.au">
+<meta property="og:image" content="https://schedy.com.au/og-image.jpg">
+<meta property="og:site_name" content="Schedy">
+<meta property="og:locale" content="en_AU">
+
+<!-- ── Twitter Card ── -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@schedyau">
+<meta name="twitter:title" content="Schedy – Book Appointments Effortlessly">
+<meta name="twitter:description" content="Find and book top-rated services across Sydney in seconds.">
+
+<!-- ── PWA ── -->
+<meta name="theme-color" content="#240046">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Schedy">
+<!-- <link rel="manifest" href="/manifest.json"> -->
+ <link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/icon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+
+<!-- ── Fonts & Icons ── -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- ── JSON-LD Structured Data ── -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebApplication",
+      "name":"Schedy",
+      "url":"https://schedy.com.au",
+      "description":"Book appointments effortlessly across Sydney.",
+      "applicationCategory":"BusinessApplication",
+      "operatingSystem":"Web Browser",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"AUD"},
+      "areaServed":{"@type":"City","name":"Sydney","addressCountry":"AU"}
+    },
+    {
+      "@type":"Organization",
+      "name":"Schedy Pty Ltd",
+      "url":"https://schedy.com.au",
+      "logo":"https://schedy.com.au/logo.png",
+      "contactPoint":{"@type":"ContactPoint","email":"support@schedy.com.au","contactType":"customer service","availableLanguage":"English"},
+      "sameAs":["https://instagram.com/schedyau","https://facebook.com/schedyau","https://twitter.com/schedyau"]
+    }
+  ]
+}
+</script>
+
+<style>
+  /* ── SKIP LINK ── */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #5A189A;
+  color: #fff;
+  padding: .75rem 1.5rem;
+  border-radius: 0 0 10px 10px;
+  font-size: .9rem;
+  font-weight: 600;
+  z-index: 10000;
+  transition: top .3s ease;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   VARIABLES & RESET
+═══════════════════════════════════════════════════════════════ */
+:root {
+  --dark-amethyst:#240046;--indigo-ink:#3C096C;--indigo-velvet:#5A189A;
+  --royal-violet:#7B2CBF;--lavender-purple:#9D4EDD;--mauve-magic:#C77DFF;
+  --mauve:#E0AAFF;--white:#FFFFFF;--light-bg:#F8F5FF;
+  --text-dark:#1a1a2e;--text-light:#6b7280;
+  --glass-bg:rgba(255,255,255,.08);--glass-border:rgba(255,255,255,.12);
+  --success:#22c55e;--error:#ef4444;--warning:#f59e0b;
+  --shadow-sm:0 2px 8px rgba(36,0,70,.08);
+  --shadow-md:0 8px 30px rgba(36,0,70,.12);
+  --shadow-lg:0 20px 60px rgba(36,0,70,.15);
+  --radius-sm:10px;--radius-md:16px;--radius-lg:24px;
+  --transition:.3s ease;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--text-dark);background:var(--white);overflow-x:hidden;}
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--light-bg);}
+::-webkit-scrollbar-thumb{background:var(--lavender-purple);border-radius:10px;}
+img{display:block;}
+button,input,select,textarea{font-family:'Inter',sans-serif;}
+
+/* ── SCROLL ANIMATIONS ── */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-left{opacity:0;transform:translateX(-30px);transition:opacity .7s ease,transform .7s ease;}
+.reveal-left.visible{opacity:1;transform:translateX(0);}
+.reveal-right{opacity:0;transform:translateX(30px);transition:opacity .7s ease,transform .7s ease;}
+.reveal-right.visible{opacity:1;transform:translateX(0);}
+
+/* ═══════════════════════════════════════════════════════════════
+   COOKIE BANNER
+═══════════════════════════════════════════════════════════════ */
+.cookie-banner{
+  position:fixed;bottom:0;left:0;right:0;z-index:9990;
+  background:rgba(36,0,70,.97);backdrop-filter:blur(20px);
+  border-top:1px solid rgba(255,255,255,.1);
+  padding:1.25rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+  flex-wrap:wrap;
+  transform:translateY(100%);transition:transform .5s ease;
+}
+.cookie-banner.show{transform:translateY(0);}
+.cookie-text{flex:1;min-width:200px;}
+.cookie-text p{color:rgba(255,255,255,.8);font-size:.85rem;line-height:1.6;}
+.cookie-text a{color:var(--mauve-magic);text-decoration:underline;}
+.cookie-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn-cookie-accept{background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));color:#fff;border:none;padding:.6rem 1.5rem;border-radius:50px;font-size:.85rem;font-weight:600;cursor:pointer;transition:all var(--transition);}
+.btn-cookie-accept:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(157,78,221,.4);}
+.btn-cookie-decline{background:transparent;color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.2);padding:.6rem 1.25rem;border-radius:50px;font-size:.85rem;cursor:pointer;transition:all var(--transition);}
+.btn-cookie-decline:hover{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.4);}
+
+/* ═══════════════════════════════════════════════════════════════
+   NAV
+═══════════════════════════════════════════════════════════════ */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 2rem;transition:all .4s ease;background:transparent;}
+nav.scrolled{background:rgba(36,0,70,.95);backdrop-filter:blur(20px);box-shadow:0 4px 30px rgba(36,0,70,.2);}
+.nav-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:72px;}
+.logo{font-family:'Playfair Display',serif;font-size:1.75rem;font-weight:700;color:var(--white);text-decoration:none;display:flex;align-items:center;gap:.5rem;}
+.logo-icon{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--dark-amethyst);}
+.nav-links{display:flex;gap:1.75rem;align-items:center;list-style:none;}
+.nav-links a{color:rgba(255,255,255,.8);text-decoration:none;font-size:.88rem;font-weight:500;transition:color var(--transition);position:relative;}
+.nav-links a:hover{color:var(--mauve);}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--mauve-magic);transition:width var(--transition);}
+.nav-links a:hover::after{width:100%;}
+.nav-cta{background:linear-gradient(135deg,var(--royal-violet),var(--lavender-purple));color:var(--white)!important;padding:.55rem 1.25rem;border-radius:50px;font-weight:600!important;transition:transform var(--transition),box-shadow var(--transition)!important;}
+.nav-cta::after{display:none!important;}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(123,44,191,.4);}
+.nav-right{display:flex;align-items:center;gap:.6rem;}
+.nav-auth-btns{display:flex;align-items:center;gap:.5rem;margin-left:.75rem;}
+.btn-ln{background:transparent;border:1.5px solid rgba(255,255,255,.25);color:rgba(255,255,255,.85);padding:.42rem .95rem;border-radius:50px;cursor:pointer;font-size:.82rem;font-weight:500;transition:all var(--transition);}
+.btn-ln:hover{border-color:var(--mauve);color:var(--mauve);}
+.btn-su{background:linear-gradient(135deg,var(--royal-violet),var(--lavender-purple));border:none;color:#fff;padding:.42rem .95rem;border-radius:50px;cursor:pointer;font-size:.82rem;font-weight:600;transition:all var(--transition);box-shadow:0 4px 15px rgba(157,78,221,.3);}
+.btn-su:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(157,78,221,.5);}
+.btn-jb-nav{background:transparent;border:1.5px solid var(--mauve-magic);color:var(--mauve-magic);padding:.42rem .95rem;border-radius:50px;cursor:pointer;font-size:.82rem;font-weight:500;transition:all var(--transition);white-space:nowrap;}
+.btn-jb-nav:hover{background:var(--mauve-magic);color:var(--dark-amethyst);}
+
+/* ── Notification Bell ── */
+.notif-wrap{position:relative;}
+.notif-btn{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.2);color:rgba(255,255,255,.8);font-size:.9rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all var(--transition);}
+.notif-btn:hover{background:rgba(255,255,255,.18);color:#fff;}
+.notif-badge{position:absolute;top:-3px;right:-3px;width:16px;height:16px;border-radius:50%;background:#ef4444;color:#fff;font-size:.6rem;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid rgba(36,0,70,.95);}
+.notif-dropdown{display:none;position:absolute;top:calc(100% + 12px);right:0;background:#fff;border-radius:var(--radius-md);box-shadow:var(--shadow-lg);min-width:320px;border:1px solid rgba(90,24,154,.08);z-index:200;overflow:hidden;}
+.notif-dropdown.open{display:block;animation:dropIn .2s ease;}
+.notif-header{padding:1rem 1.25rem;border-bottom:1px solid #f3f4f6;display:flex;justify-content:space-between;align-items:center;}
+.notif-header h4{font-size:.9rem;color:var(--dark-amethyst);font-weight:700;}
+.notif-header button{background:none;border:none;font-size:.75rem;color:var(--lavender-purple);cursor:pointer;font-weight:600;}
+.notif-item{padding:.85rem 1.25rem;display:flex;gap:.75rem;align-items:flex-start;border-bottom:1px solid #f9fafb;transition:background var(--transition);cursor:pointer;}
+.notif-item:hover{background:var(--light-bg);}
+.notif-item.unread{background:#faf7ff;}
+.notif-icon{width:36px;height:36px;min-width:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;}
+.ni-purple{background:rgba(157,78,221,.1);color:var(--lavender-purple);}
+.ni-green{background:rgba(34,197,94,.1);color:#22c55e;}
+.ni-blue{background:rgba(59,130,246,.1);color:#3b82f6;}
+.notif-item-text p{font-size:.82rem;color:var(--text-dark);line-height:1.4;margin-bottom:.2rem;}
+.notif-item-text span{font-size:.73rem;color:var(--text-light);}
+.notif-empty{padding:2rem;text-align:center;color:var(--text-light);font-size:.85rem;}
+.notif-footer{padding:.75rem;text-align:center;}
+.notif-footer a{font-size:.8rem;color:var(--lavender-purple);font-weight:600;text-decoration:none;}
+
+/* ── User Menu ── */
+.user-menu-wrap{position:relative;}
+.user-avatar-btn{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));border:2px solid rgba(255,255,255,.2);color:#fff;font-size:.82rem;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all var(--transition);}
+.user-avatar-btn:hover{border-color:var(--mauve);}
+.user-dropdown{display:none;position:absolute;top:calc(100% + 12px);right:0;background:#fff;border-radius:var(--radius-md);box-shadow:var(--shadow-lg);padding:.75rem;min-width:200px;border:1px solid rgba(90,24,154,.08);z-index:200;}
+.user-dropdown.open{display:block;animation:dropIn .2s ease;}
+@keyframes dropIn{from{opacity:0;transform:translateY(-6px);}to{opacity:1;transform:translateY(0);}}
+.udrop-name{padding:.5rem .75rem .75rem;border-bottom:1px solid #f3f4f6;margin-bottom:.5rem;}
+.udrop-name strong{display:block;font-size:.9rem;color:var(--dark-amethyst);}
+.udrop-name span{font-size:.75rem;color:var(--text-light);}
+.udrop-link{display:flex;align-items:center;gap:.6rem;padding:.55rem .75rem;border-radius:10px;color:var(--text-dark);font-size:.875rem;text-decoration:none;cursor:pointer;transition:background var(--transition);background:none;border:none;width:100%;}
+.udrop-link:hover{background:var(--light-bg);}
+.udrop-link.logout{color:#dc2626;margin-top:.25rem;}
+.hamburger{display:none;cursor:pointer;flex-direction:column;gap:5px;background:none;border:none;padding:4px;}
+.hamburger span{width:24px;height:2px;background:var(--white);transition:all var(--transition);border-radius:2px;}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.hamburger.active span:nth-child(2){opacity:0;}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+.mobile-menu{display:none;position:fixed;top:72px;left:0;right:0;background:rgba(36,0,70,.98);backdrop-filter:blur(20px);padding:2rem;flex-direction:column;gap:1rem;max-height:calc(100vh - 72px);overflow-y:auto;}
+.mobile-menu.active{display:flex;}
+.mobile-menu a,.mobile-menu button.mm-link{color:rgba(255,255,255,.85);text-decoration:none;font-size:1rem;padding:.65rem 0;border-bottom:1px solid rgba(255,255,255,.08);background:none;border-top:none;border-left:none;border-right:none;text-align:left;cursor:pointer;width:100%;}
+.mm-btns{display:flex;gap:.75rem;padding-top:.5rem;flex-wrap:wrap;}
+.mm-btns button{flex:1;min-width:100px;padding:.6rem 1rem;border-radius:50px;font-size:.9rem;cursor:pointer;}
+
+/* ═══════════════════════════════════════════════════════════════
+   SKELETON LOADER
+═══════════════════════════════════════════════════════════════ */
+@keyframes shimmer{0%{background-position:-400px 0;}100%{background-position:400px 0;}}
+.skeleton{
+  background:linear-gradient(90deg,#f0f0f0 25%,#e8e8e8 50%,#f0f0f0 75%);
+  background-size:800px 100%;
+  animation:shimmer 1.6s infinite;
+  border-radius:8px;
+}
+.skel-card{background:#fff;border-radius:var(--radius-lg);padding:2rem;border:1px solid rgba(90,24,154,.06);}
+.skel-img{height:140px;margin-bottom:1.25rem;}
+.skel-icon{width:56px;height:56px;border-radius:16px;margin-bottom:1.25rem;}
+.skel-title{height:22px;width:65%;margin-bottom:.75rem;}
+.skel-text{height:14px;margin-bottom:.4rem;}
+.skel-text.w80{width:80%;}
+.skel-text.w60{width:60%;}
+.skel-text.w90{width:90%;}
+
+/* ═══════════════════════════════════════════════════════════════
+   HERO
+═══════════════════════════════════════════════════════════════ */
+.hero{min-height:100vh;background:linear-gradient(160deg,var(--dark-amethyst) 0%,var(--indigo-ink) 30%,var(--indigo-velvet) 60%,var(--royal-violet) 100%);position:relative;display:flex;align-items:center;justify-content:center;padding:6rem 2rem 4rem;overflow:hidden;}
+.hero-orbs{position:absolute;inset:0;overflow:hidden;pointer-events:none;}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.3;animation:float 8s ease-in-out infinite;}
+.orb1{width:400px;height:400px;background:var(--lavender-purple);top:-10%;right:-5%;animation-delay:0s;}
+.orb2{width:300px;height:300px;background:var(--mauve-magic);bottom:10%;left:-8%;animation-delay:2s;}
+.orb3{width:200px;height:200px;background:var(--royal-violet);top:40%;right:20%;animation-delay:4s;}
+@keyframes float{0%,100%{transform:translateY(0) scale(1);}50%{transform:translateY(-30px) scale(1.05);}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:60px 60px;}
+.hero-content{max-width:820px;text-align:center;position:relative;z-index:2;}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);padding:.5rem 1.25rem;border-radius:50px;color:var(--mauve);font-size:.85rem;font-weight:500;margin-bottom:2rem;backdrop-filter:blur(10px);}
+.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--mauve-magic);animation:pulse-dot 2s ease-in-out infinite;}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.5;transform:scale(1.5);}}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,4.5rem);color:var(--white);font-weight:700;line-height:1.1;margin-bottom:1.5rem;}
+.hero h1 .gradient-text{background:linear-gradient(135deg,var(--mauve-magic),var(--mauve),#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero p{font-size:clamp(1rem,2vw,1.2rem);color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:2.5rem;max-width:600px;margin-left:auto;margin-right:auto;}
+.hero-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.btn-primary{background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));color:var(--white);padding:1rem 2.5rem;border-radius:50px;border:none;cursor:pointer;font-size:1rem;font-weight:600;transition:all var(--transition);box-shadow:0 8px 30px rgba(157,78,221,.4);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(157,78,221,.6);}
+.btn-secondary{background:var(--glass-bg);border:1px solid var(--glass-border);color:var(--white);padding:1rem 2.5rem;border-radius:50px;cursor:pointer;font-size:1rem;font-weight:500;transition:all var(--transition);backdrop-filter:blur(10px);}
+.btn-secondary:hover{background:rgba(255,255,255,.15);transform:translateY(-2px);}
+.hero-stats{display:flex;justify-content:center;gap:3rem;margin-top:3.5rem;flex-wrap:wrap;}
+.stat{text-align:center;}
+.stat-num{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--white);}
+.stat-label{color:rgba(255,255,255,.5);font-size:.8rem;margin-top:.25rem;}
+
+/* ─ Animated counter ─ */
+.counter{display:inline-block;}
+
+/* ═══════════════════════════════════════════════════════════════
+   GALLERY
+═══════════════════════════════════════════════════════════════ */
+.gallery{background:var(--white);padding:4rem 2rem;overflow:hidden;}
+.gallery-inner{max-width:1200px;margin:0 auto;}
+.gallery-inner>h2{font-family:'Playfair Display',serif;text-align:center;font-size:clamp(1.6rem,3vw,2.25rem);color:var(--dark-amethyst);margin-bottom:.5rem;}
+.gallery-inner>p{text-align:center;color:var(--text-light);margin-bottom:2.5rem;font-size:1rem;}
+.gallery-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1rem;height:360px;}
+.gallery-item{border-radius:20px;overflow:hidden;position:relative;cursor:pointer;}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.gallery-item:hover img{transform:scale(1.06);}
+.gallery-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(36,0,70,.85) 0%,transparent 55%);display:flex;align-items:flex-end;padding:1.5rem;}
+.gallery-overlay-txt h3{font-family:'Playfair Display',serif;color:#fff;font-size:1.05rem;}
+.gallery-overlay-txt span{display:block;color:rgba(255,255,255,.6);font-size:.78rem;margin-top:.2rem;}
+.gallery-tag{position:absolute;top:1rem;left:1rem;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.15);color:#fff;font-size:.72rem;padding:.3rem .75rem;border-radius:20px;font-weight:500;}
+
+/* ═══════════════════════════════════════════════════════════════
+   SECTION COMMON
+═══════════════════════════════════════════════════════════════ */
+section{padding:6rem 2rem;}
+.section-header{text-align:center;max-width:650px;margin:0 auto 4rem;}
+.section-tag{display:inline-flex;align-items:center;gap:.4rem;color:var(--royal-violet);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;margin-bottom:1rem;}
+.section-tag i{font-size:.7rem;}
+.section-header h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--dark-amethyst);line-height:1.2;margin-bottom:1rem;}
+.section-header p{color:var(--text-light);font-size:1.05rem;line-height:1.7;}
+
+/* ═══════════════════════════════════════════════════════════════
+   PROVIDER SEARCH
+═══════════════════════════════════════════════════════════════ */
+.provider-search-section{background:var(--light-bg);padding:5rem 2rem;}
+.ps-wrap{max-width:1200px;margin:0 auto;}
+.ps-bar{display:flex;gap:.75rem;background:#fff;border-radius:var(--radius-lg);padding:.75rem;box-shadow:var(--shadow-md);margin-bottom:2rem;flex-wrap:wrap;}
+.ps-input-wrap{flex:2;min-width:180px;position:relative;}
+.ps-input-wrap i{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--text-light);font-size:.85rem;}
+.ps-input{width:100%;padding:.72rem 1rem .72rem 2.5rem;border:1.5px solid #e5e7eb;border-radius:var(--radius-sm);font-size:.9rem;outline:none;transition:border-color var(--transition);background:#fff;}
+.ps-input:focus{border-color:var(--lavender-purple);}
+.ps-select{flex:1;min-width:140px;padding:.72rem 1rem;border:1.5px solid #e5e7eb;border-radius:var(--radius-sm);font-size:.9rem;outline:none;transition:border-color var(--transition);cursor:pointer;background:#fff;color:var(--text-dark);}
+.ps-select:focus{border-color:var(--lavender-purple);}
+.ps-btn{background:linear-gradient(135deg,var(--indigo-velvet),var(--lavender-purple));color:#fff;border:none;padding:.72rem 2rem;border-radius:var(--radius-sm);font-size:.9rem;font-weight:600;cursor:pointer;transition:all var(--transition);white-space:nowrap;}
+.ps-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(90,24,154,.3);}
+.provider-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;}
+.provider-card{background:#fff;border-radius:var(--radius-lg);overflow:hidden;border:1px solid rgba(90,24,154,.06);transition:all var(--transition);cursor:pointer;}
+.provider-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.pc-img{height:160px;overflow:hidden;position:relative;}
+.pc-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.provider-card:hover .pc-img img{transform:scale(1.06);}
+.pc-cat-badge{position:absolute;top:.75rem;left:.75rem;background:rgba(36,0,70,.8);backdrop-filter:blur(8px);color:#fff;font-size:.7rem;font-weight:600;padding:.3rem .75rem;border-radius:20px;}
+.pc-avail{position:absolute;top:.75rem;right:.75rem;font-size:.7rem;font-weight:600;padding:.3rem .75rem;border-radius:20px;}
+.pc-avail.avail-yes{background:rgba(34,197,94,.15);color:#16a34a;border:1px solid rgba(34,197,94,.3);}
+.pc-avail.avail-no{background:rgba(239,68,68,.1);color:#dc2626;border:1px solid rgba(239,68,68,.2);}
+.pc-body{padding:1.25rem;}
+.pc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.5rem;}
+.pc-name{font-size:1rem;font-weight:700;color:var(--dark-amethyst);}
+.pc-price{font-size:.9rem;font-weight:700;color:var(--royal-violet);}
+.pc-price span{font-size:.72rem;font-weight:400;color:var(--text-light);}
+.pc-suburb{font-size:.8rem;color:var(--text-light);margin-bottom:.75rem;display:flex;align-items:center;gap:.3rem;}
+.pc-suburb i{font-size:.7rem;color:var(--lavender-purple);}
+.pc-rating{display:flex;align-items:center;gap:.4rem;margin-bottom:.75rem;}
+.pc-stars{color:#fbbf24;font-size:.75rem;}
+.pc-rating-num{font-size:.8rem;font-weight:600;color:var(--dark-amethyst);}
+.pc-rating-count{font-size:.75rem;color:var(--text-light);}
+.pc-services{display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:1rem;}
+.pc-service-tag{font-size:.7rem;background:rgba(90,24,154,.05);color:var(--indigo-velvet);padding:.2rem .6rem;border-radius:20px;font-weight:500;}
+.pc-btn{width:100%;padding:.65rem;background:linear-gradient(135deg,var(--indigo-velvet),var(--royal-violet));color:#fff;border:none;border-radius:var(--radius-sm);font-size:.85rem;font-weight:600;cursor:pointer;transition:all var(--transition);}
+.pc-btn:hover{opacity:.9;}
+.ps-load-more{text-align:center;margin-top:2.5rem;}
+.btn-load-more{background:transparent;border:2px solid var(--lavender-purple);color:var(--royal-violet);padding:.85rem 2.5rem;border-radius:50px;font-size:.95rem;font-weight:600;cursor:pointer;transition:all var(--transition);}
+.btn-load-more:hover{background:var(--lavender-purple);color:#fff;}
+.ps-filter-chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.filter-chip{padding:.4rem .9rem;border-radius:50px;font-size:.78rem;font-weight:500;cursor:pointer;border:1.5px solid #e5e7eb;background:#fff;color:var(--text-dark);transition:all var(--transition);}
+.filter-chip:hover,.filter-chip.active{border-color:var(--lavender-purple);background:rgba(157,78,221,.06);color:var(--royal-violet);}
+.ps-results-count{color:var(--text-light);font-size:.85rem;margin-bottom:1rem;}
+
+/* ═══════════════════════════════════════════════════════════════
+   SERVICES
+═══════════════════════════════════════════════════════════════ */
+.services{background:var(--white);}
+.services-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;}
+.service-card{background:var(--light-bg);border-radius:20px;padding:2.5rem 2rem;border:1px solid rgba(90,24,154,.06);transition:all .4s;cursor:pointer;position:relative;overflow:hidden;}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--indigo-velvet),var(--mauve-magic));transform:scaleX(0);transition:transform .4s;transform-origin:left;}
+.service-card:hover::before{transform:scaleX(1);}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.service-img{width:100%;height:140px;border-radius:14px;overflow:hidden;margin-bottom:1.5rem;}
+.service-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.service-card:hover .service-img img{transform:scale(1.05);}
+.service-icon{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1.5rem;transition:transform var(--transition);}
+.service-card:hover .service-icon{transform:scale(1.1);}
+.si-1{background:linear-gradient(135deg,#f3e8ff,#e9d5ff);color:var(--indigo-velvet);}
+.si-2{background:linear-gradient(135deg,#ede9fe,#ddd6fe);color:var(--royal-violet);}
+.si-3{background:linear-gradient(135deg,#fae8ff,#f5d0fe);color:#86198f;}
+.si-4{background:linear-gradient(135deg,#e8e0ff,#d4c5ff);color:var(--indigo-ink);}
+.si-5{background:linear-gradient(135deg,#f0e6ff,#e2d1ff);color:var(--indigo-velvet);}
+.si-6{background:linear-gradient(135deg,#ece5ff,#ddd1ff);color:var(--royal-violet);}
+.service-card h3{font-size:1.2rem;font-weight:700;color:var(--dark-amethyst);margin-bottom:.75rem;}
+.service-card p{color:var(--text-light);font-size:.92rem;line-height:1.7;margin-bottom:1.25rem;}
+.service-list{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;}
+.service-list li{font-size:.78rem;color:var(--indigo-velvet);background:rgba(90,24,154,.06);padding:.3rem .75rem;border-radius:20px;font-weight:500;}
+.service-count-badge{position:absolute;top:1rem;right:1rem;background:var(--mauve-magic);color:var(--dark-amethyst);font-size:.7rem;font-weight:700;padding:.25rem .65rem;border-radius:20px;}
+
+/* ═══════════════════════════════════════════════════════════════
+   HOW IT WORKS
+═══════════════════════════════════════════════════════════════ */
+.how-it-works{background:var(--light-bg);}
+.steps-container{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:0;position:relative;}
+.steps-line{position:absolute;left:28px;top:40px;bottom:40px;width:2px;background:linear-gradient(to bottom,var(--mauve),var(--indigo-velvet));}
+.step-item{display:flex;gap:2rem;align-items:flex-start;padding:2rem 0;position:relative;}
+.step-number{width:56px;height:56px;min-width:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--white);background:linear-gradient(135deg,var(--indigo-velvet),var(--royal-violet));box-shadow:0 8px 25px rgba(90,24,154,.3);position:relative;z-index:2;}
+.step-content h3{font-size:1.25rem;font-weight:700;color:var(--dark-amethyst);margin-bottom:.5rem;}
+.step-content p{color:var(--text-light);line-height:1.7;font-size:.95rem;}
+.step-detail-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(157,78,221,.08);color:var(--royal-violet);padding:.3rem .75rem;border-radius:20px;font-size:.75rem;font-weight:500;margin-top:.5rem;}
+
+/* ═══════════════════════════════════════════════════════════════
+   LOCATIONS
+═══════════════════════════════════════════════════════════════ */
+.locations{background:linear-gradient(160deg,var(--dark-amethyst),var(--indigo-ink),var(--indigo-velvet));position:relative;}
+.locations .section-header h2{color:var(--white);}
+.locations .section-header p{color:rgba(255,255,255,.6);}
+.locations .section-tag{color:var(--mauve);}
+.location-search-wrap{max-width:600px;margin:0 auto 3rem;position:relative;}
+.location-search{width:100%;padding:1rem 1.5rem 1rem 3.25rem;border-radius:50px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:var(--white);font-size:1rem;backdrop-filter:blur(10px);outline:none;transition:border-color var(--transition);}
+.location-search::placeholder{color:rgba(255,255,255,.4);}
+.location-search:focus{border-color:var(--mauve-magic);}
+.search-icon{position:absolute;left:1.25rem;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.4);font-size:.95rem;}
+.suburbs-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.75rem;max-height:420px;overflow-y:auto;padding-right:.5rem;}
+.suburbs-grid::-webkit-scrollbar{width:4px;}
+.suburbs-grid::-webkit-scrollbar-thumb{background:var(--lavender-purple);border-radius:10px;}
+.suburbs-grid::-webkit-scrollbar-track{background:rgba(255,255,255,.05);}
+.suburb-tag{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:.65rem 1rem;border-radius:12px;color:rgba(255,255,255,.75);font-size:.85rem;font-weight:500;cursor:pointer;transition:all var(--transition);text-align:center;display:flex;align-items:center;justify-content:center;gap:.4rem;}
+.suburb-tag:hover{background:rgba(157,78,221,.2);border-color:var(--lavender-purple);color:var(--white);transform:translateY(-2px);}
+.suburb-tag i{font-size:.65rem;color:var(--mauve-magic);}
+.suburb-count{text-align:center;margin-top:2rem;color:rgba(255,255,255,.4);font-size:.85rem;}
+
+/* ═══════════════════════════════════════════════════════════════
+   FEATURES
+═══════════════════════════════════════════════════════════════ */
+.features{background:var(--white);}
+.features-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;}
+.feature-item{display:flex;gap:1.25rem;align-items:flex-start;padding:1.5rem;border-radius:16px;transition:background var(--transition);}
+.feature-item:hover{background:var(--light-bg);transform:translateY(-2px);}
+.feature-icon{width:44px;height:44px;min-width:44px;border-radius:12px;background:linear-gradient(135deg,rgba(90,24,154,.1),rgba(157,78,221,.1));display:flex;align-items:center;justify-content:center;color:var(--indigo-velvet);font-size:1.1rem;}
+.feature-item h4{font-size:1rem;font-weight:700;color:var(--dark-amethyst);margin-bottom:.35rem;}
+.feature-item p{font-size:.88rem;color:var(--text-light);line-height:1.6;}
+
+/* ═══════════════════════════════════════════════════════════════
+   FOR BUSINESS
+═══════════════════════════════════════════════════════════════ */
+.for-business{background:var(--light-bg);padding:6rem 2rem;overflow:hidden;}
+.biz-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
+.biz-tag{display:inline-flex;align-items:center;gap:.4rem;color:var(--royal-violet);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;margin-bottom:1rem;}
+.biz-content h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,2.75rem);font-weight:700;color:var(--dark-amethyst);margin-bottom:1rem;line-height:1.2;}
+.biz-content>p{color:var(--text-light);line-height:1.7;margin-bottom:2rem;font-size:1rem;}
+.biz-benefits{list-style:none;margin-bottom:2.5rem;}
+.biz-benefits li{display:flex;align-items:flex-start;gap:.75rem;padding:.6rem 0;font-size:.95rem;color:var(--text-dark);}
+.biz-benefits li .bi-icon{width:24px;height:24px;min-width:24px;border-radius:50%;background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));color:#fff;font-size:.65rem;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+.biz-image-wrap{position:relative;}
+.biz-image-wrap img{width:100%;border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);object-fit:cover;height:480px;}
+.biz-image-badge{position:absolute;bottom:2rem;left:-1.5rem;background:#fff;border-radius:16px;padding:1rem 1.5rem;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:.75rem;z-index:1;}
+.biz-badge-icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--indigo-velvet),var(--lavender-purple));display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.1rem;}
+.biz-badge-text strong{display:block;font-size:1rem;color:var(--dark-amethyst);}
+.biz-badge-text span{font-size:.78rem;color:var(--text-light);}
+.btn-join-biz{display:inline-flex;align-items:center;gap:.6rem;background:linear-gradient(135deg,var(--dark-amethyst),var(--indigo-velvet));color:#fff;padding:1rem 2.5rem;border-radius:50px;border:none;cursor:pointer;font-size:1rem;font-weight:600;transition:all var(--transition);box-shadow:0 8px 25px rgba(36,0,70,.25);}
+.btn-join-biz:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(36,0,70,.35);}
+
+/* ═══════════════════════════════════════════════════════════════
+   TESTIMONIALS
+═══════════════════════════════════════════════════════════════ */
+.testimonials{background:var(--white);}
+.testimonials-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;}
+.testimonial-card{background:var(--light-bg);border-radius:20px;padding:2rem;border:1px solid rgba(90,24,154,.05);transition:transform var(--transition);}
+.testimonial-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
+.stars{color:#fbbf24;font-size:.85rem;margin-bottom:1rem;}
+.testimonial-card blockquote{font-size:.95rem;color:var(--text-light);line-height:1.7;font-style:italic;margin-bottom:1.5rem;}
+.testimonial-author{display:flex;align-items:center;gap:.75rem;}
+.author-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;font-size:.9rem;flex-shrink:0;}
+.author-avatar img{width:100%;height:100%;object-fit:cover;}
+.author-info h5{font-size:.9rem;color:var(--dark-amethyst);font-weight:600;}
+.author-info span{font-size:.78rem;color:var(--text-light);}
+
+/* ═══════════════════════════════════════════════════════════════
+   FAQ
+═══════════════════════════════════════════════════════════════ */
+.faq{background:var(--light-bg);padding:6rem 2rem;}
+.faq-list{max-width:780px;margin:0 auto;}
+.faq-item{background:#fff;border:1.5px solid rgba(90,24,154,.08);border-radius:16px;margin-bottom:.75rem;overflow:hidden;transition:border-color var(--transition);}
+.faq-item.open{border-color:var(--lavender-purple);}
+.faq-question{width:100%;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:1.25rem 1.5rem;font-size:1rem;font-weight:600;color:var(--dark-amethyst);text-align:left;transition:background var(--transition);}
+.faq-question:hover{background:var(--light-bg);}
+.faq-item.open .faq-question{background:rgba(157,78,221,.04);color:var(--royal-violet);}
+.faq-question i{transition:transform var(--transition);color:var(--lavender-purple);font-size:.85rem;flex-shrink:0;margin-left:1rem;}
+.faq-item.open .faq-question i{transform:rotate(180deg);}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease,padding var(--transition);padding:0 1.5rem;}
+.faq-item.open .faq-answer{max-height:300px;padding:0 1.5rem 1.5rem;}
+.faq-answer p{color:var(--text-light);line-height:1.7;font-size:.95rem;}
+
+/* ═══════════════════════════════════════════════════════════════
+   BOOKING
+═══════════════════════════════════════════════════════════════ */
+.booking{background:var(--white);}
+.booking-wrapper{max-width:800px;margin:0 auto;background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);overflow:hidden;position:relative;}
+.booking-header{background:linear-gradient(135deg,var(--indigo-ink),var(--indigo-velvet));padding:2.5rem 3rem;color:var(--white);}
+.booking-header h3{font-family:'Playfair Display',serif;font-size:1.75rem;margin-bottom:.5rem;}
+.booking-header p{color:rgba(255,255,255,.65);font-size:.95rem;}
+.booking-progress{display:flex;gap:0;margin-top:1.5rem;}
+.progress-step{flex:1;text-align:center;position:relative;padding-top:1.5rem;}
+.progress-step::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:rgba(255,255,255,.15);}
+.progress-step.active::before{background:linear-gradient(90deg,var(--mauve-magic),var(--mauve));}
+.progress-step span{font-size:.72rem;color:rgba(255,255,255,.4);font-weight:500;}
+.progress-step.active span{color:var(--mauve);}
+.booking-body{padding:2.5rem 3rem;}
+.form-step{display:none;}
+.form-step.active{display:block;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.form-group{margin-bottom:1.25rem;}
+.form-group label{display:block;font-size:.85rem;font-weight:600;color:var(--dark-amethyst);margin-bottom:.5rem;}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.85rem 1.15rem;border:1.5px solid #e5e7eb;border-radius:12px;font-size:.95rem;color:var(--text-dark);outline:none;transition:border-color var(--transition),box-shadow var(--transition);background:var(--white);}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--lavender-purple);box-shadow:0 0 0 4px rgba(157,78,221,.1);}
+.form-group textarea{resize:vertical;min-height:100px;}
+.input-error{border-color:var(--error)!important;}
+.input-success{border-color:var(--success)!important;}
+.field-hint{font-size:.75rem;color:var(--text-light);margin-top:.35rem;}
+.field-error{font-size:.75rem;color:var(--error);margin-top:.35rem;display:none;}
+.time-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.5rem;}
+.time-slot{padding:.6rem;text-align:center;border:1.5px solid #e5e7eb;border-radius:10px;font-size:.85rem;font-weight:500;cursor:pointer;transition:all var(--transition);background:var(--white);color:var(--text-dark);}
+.time-slot:hover{border-color:var(--lavender-purple);background:rgba(157,78,221,.05);}
+.time-slot.selected{background:var(--indigo-velvet);border-color:var(--indigo-velvet);color:var(--white);}
+.time-slot.booked{opacity:.4;cursor:not-allowed;text-decoration:line-through;}
+.form-nav{display:flex;justify-content:space-between;margin-top:2rem;gap:1rem;}
+.btn-back{padding:.85rem 2rem;border-radius:50px;border:1.5px solid #e5e7eb;background:var(--white);font-size:.95rem;font-weight:600;cursor:pointer;color:var(--text-dark);transition:all var(--transition);}
+.btn-back:hover{border-color:var(--lavender-purple);}
+.btn-next{padding:.85rem 2.5rem;border-radius:50px;border:none;background:linear-gradient(135deg,var(--indigo-velvet),var(--royal-violet));color:var(--white);font-size:.95rem;font-weight:600;cursor:pointer;transition:all var(--transition);box-shadow:0 6px 20px rgba(90,24,154,.3);}
+.btn-next:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(90,24,154,.4);}
+.btn-next:disabled{opacity:.5;cursor:not-allowed;transform:none;}
+.confirmation-box{text-align:center;padding:2rem 0;}
+.confirm-icon{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2.5rem;color:var(--white);}
+.confirmation-box h3{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--dark-amethyst);margin-bottom:.5rem;}
+.confirmation-box p{color:var(--text-light);line-height:1.7;}
+.booking-summary{background:var(--light-bg);border-radius:16px;padding:1.5rem;margin-top:1.5rem;text-align:left;}
+.summary-row{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:1px solid rgba(0,0,0,.05);font-size:.9rem;}
+.summary-row:last-child{border:none;}
+.summary-label{color:var(--text-light);}
+.summary-value{font-weight:600;color:var(--dark-amethyst);}
+.booking-ref{display:inline-flex;align-items:center;gap:.5rem;background:rgba(157,78,221,.1);color:var(--royal-violet);padding:.5rem 1rem;border-radius:20px;font-size:.85rem;font-weight:600;margin-top:1rem;}
+/* Payment */
+.payment-summary-mini{background:var(--light-bg);border-radius:14px;padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;flex-wrap:wrap;gap:.75rem;}
+.ps-details{font-size:.88rem;color:var(--text-dark);}
+.ps-details strong{display:block;color:var(--dark-amethyst);font-size:.95rem;margin-bottom:.15rem;}
+.ps-price{font-family:'Playfair Display',serif;font-size:1.85rem;color:var(--royal-violet);font-weight:700;}
+.payment-methods-label{font-size:.85rem;font-weight:600;color:var(--dark-amethyst);margin-bottom:.75rem;}
+.payment-methods{display:flex;gap:.75rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+.pm-opt{flex:1;min-width:110px;padding:.85rem .75rem;border:1.5px solid #e5e7eb;border-radius:14px;cursor:pointer;transition:all var(--transition);text-align:center;font-size:.82rem;font-weight:500;color:var(--text-dark);display:flex;flex-direction:column;align-items:center;gap:.4rem;background:#fff;}
+.pm-opt i{font-size:1.3rem;color:var(--lavender-purple);}
+.pm-opt.selected{border-color:var(--lavender-purple);background:rgba(157,78,221,.06);color:var(--royal-violet);}
+.pm-opt.selected i{color:var(--royal-violet);}
+.card-visual{background:linear-gradient(135deg,var(--indigo-ink) 0%,var(--royal-violet) 60%,var(--mauve-magic) 100%);border-radius:18px;padding:1.5rem;color:#fff;margin-bottom:1.5rem;position:relative;overflow:hidden;min-height:140px;box-shadow:0 10px 30px rgba(36,0,70,.25);}
+.card-visual::before{content:'';position:absolute;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.06);top:-60px;right:-40px;}
+.card-visual::after{content:'';position:absolute;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.04);bottom:-40px;left:30px;}
+.card-chip{width:36px;height:26px;border-radius:5px;background:linear-gradient(135deg,#f0d060,#d4a820);margin-bottom:1rem;position:relative;z-index:1;display:flex;overflow:hidden;}
+.card-chip::after{content:'';width:50%;height:100%;border-right:1.5px solid rgba(0,0,0,.2);}
+.card-number-disp{font-size:1.1rem;letter-spacing:4px;font-weight:500;margin-bottom:1rem;position:relative;z-index:1;font-family:'Courier New',monospace;}
+.card-bottom{display:flex;justify-content:space-between;position:relative;z-index:1;}
+.card-lb{font-size:.62rem;opacity:.6;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;}
+.card-vl{font-size:.88rem;font-weight:500;}
+.card-brand{position:absolute;top:1.25rem;right:1.5rem;z-index:1;font-size:1.5rem;opacity:.9;}
+.payment-form-fields{display:none;}
+.payment-form-fields.visible{display:block;}
+.payid-info,.cash-info{display:none;background:var(--light-bg);border-radius:14px;padding:2rem;text-align:center;margin-bottom:1rem;}
+.payid-info.visible,.cash-info.visible{display:block;}
+.payid-info i,.cash-info i{font-size:2.5rem;color:var(--lavender-purple);margin-bottom:1rem;}
+.payid-info p,.cash-info p{color:var(--text-light);font-size:.92rem;line-height:1.7;}
+.payid-info strong,.cash-info strong{color:var(--dark-amethyst);font-size:1.1rem;display:block;margin-bottom:.5rem;}
+.secure-badges{display:flex;gap:1.25rem;align-items:center;justify-content:center;margin-top:1.25rem;flex-wrap:wrap;}
+.secure-badge{display:flex;align-items:center;gap:.35rem;font-size:.75rem;color:var(--text-light);}
+.secure-badge i{color:#22c55e;font-size:.8rem;}
+.processing-anim{display:none;position:absolute;inset:0;background:rgba(255,255,255,.96);border-radius:var(--radius-lg);z-index:10;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;}
+.processing-anim.visible{display:flex;}
+.processing-spinner{width:60px;height:60px;border-radius:50%;border:4px solid rgba(157,78,221,.15);border-top-color:var(--lavender-purple);animation:spin .8s linear infinite;margin-bottom:1.5rem;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.processing-anim h4{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--dark-amethyst);margin-bottom:.5rem;}
+.processing-anim p{color:var(--text-light);font-size:.9rem;}
+.processing-steps{margin-top:1.5rem;text-align:left;display:flex;flex-direction:column;gap:.5rem;}
+.proc-step{display:flex;align-items:center;gap:.75rem;font-size:.82rem;color:var(--text-light);}
+.proc-step i{width:18px;text-align:center;}
+.proc-step.done{color:var(--success);}
+.proc-step.active-step{color:var(--royal-violet);font-weight:600;}
+
+/* ═══════════════════════════════════════════════════════════════
+   USER DASHBOARD (logged-in state)
+═══════════════════════════════════════════════════════════════ */
+.dashboard-banner{background:linear-gradient(135deg,var(--dark-amethyst),var(--indigo-velvet));padding:1.25rem 2rem;display:none;}
+.dashboard-banner.visible{display:block;}
+.db-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.db-greeting strong{display:block;color:#fff;font-size:1rem;margin-bottom:.2rem;}
+.db-greeting span{color:rgba(255,255,255,.6);font-size:.82rem;}
+.db-quick-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.db-qa-btn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.85);padding:.45rem 1rem;border-radius:50px;font-size:.78rem;font-weight:500;cursor:pointer;transition:all var(--transition);}
+.db-qa-btn:hover{background:rgba(255,255,255,.18);color:#fff;}
+
+/* ═══════════════════════════════════════════════════════════════
+   MY BOOKINGS MODAL
+═══════════════════════════════════════════════════════════════ */
+.mybookings-overlay{display:none;position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:1rem;}
+.mybookings-overlay.active{display:flex;}
+.mybookings-box{background:#fff;border-radius:var(--radius-lg);max-width:600px;width:100%;max-height:80vh;overflow:hidden;display:flex;flex-direction:column;animation:modalIn .3s ease;}
+@keyframes modalIn{from{opacity:0;transform:scale(.95) translateY(10px);}to{opacity:1;transform:scale(1) translateY(0);}}
+.mb-header{background:linear-gradient(135deg,var(--dark-amethyst),var(--indigo-velvet));padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;}
+.mb-header h3{font-family:'Playfair Display',serif;color:#fff;font-size:1.4rem;}
+.mb-close{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.15);border:none;cursor:pointer;color:#fff;font-size:.9rem;display:flex;align-items:center;justify-content:center;transition:background var(--transition);}
+.mb-close:hover{background:rgba(255,255,255,.25);}
+.mb-body{padding:1.5rem 2rem;overflow-y:auto;flex:1;}
+.mb-tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;border-bottom:1px solid #f3f4f6;padding-bottom:.5rem;}
+.mb-tab{background:none;border:none;font-size:.85rem;font-weight:600;color:var(--text-light);padding:.5rem .75rem;border-radius:8px;cursor:pointer;transition:all var(--transition);}
+.mb-tab.active{background:rgba(157,78,221,.08);color:var(--royal-violet);}
+.booking-card-mini{background:var(--light-bg);border-radius:14px;padding:1.25rem;margin-bottom:1rem;border:1px solid rgba(90,24,154,.06);}
+.bcm-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.75rem;}
+.bcm-service{font-size:.95rem;font-weight:700;color:var(--dark-amethyst);}
+.bcm-status{font-size:.72rem;font-weight:600;padding:.25rem .65rem;border-radius:20px;}
+.status-confirmed{background:rgba(34,197,94,.1);color:#16a34a;}
+.status-pending{background:rgba(245,158,11,.1);color:#d97706;}
+.status-completed{background:rgba(99,102,241,.1);color:#6366f1;}
+.status-cancelled{background:rgba(239,68,68,.1);color:#dc2626;}
+.bcm-details{display:flex;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:var(--text-light);}
+.bcm-detail{display:flex;align-items:center;gap:.3rem;}
+.bcm-detail i{color:var(--lavender-purple);font-size:.7rem;}
+.bcm-actions{display:flex;gap:.5rem;margin-top:.85rem;}
+.bcm-btn{flex:1;padding:.5rem;border-radius:8px;font-size:.78rem;font-weight:600;cursor:pointer;transition:all var(--transition);}
+.bcm-btn-reschedule{background:rgba(90,24,154,.06);color:var(--royal-violet);border:1px solid rgba(90,24,154,.15);}
+.bcm-btn-reschedule:hover{background:rgba(90,24,154,.12);}
+.bcm-btn-cancel{background:rgba(239,68,68,.05);color:#dc2626;border:1px solid rgba(239,68,68,.15);}
+.bcm-btn-cancel:hover{background:rgba(239,68,68,.1);}
+.bcm-btn-review{background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));color:#fff;border:none;}
+.mb-empty{text-align:center;padding:3rem 2rem;color:var(--text-light);}
+.mb-empty i{font-size:2.5rem;color:var(--lavender-purple);margin-bottom:1rem;display:block;}
+
+/* ═══════════════════════════════════════════════════════════════
+   ADMIN PORTAL BADGE (dev/demo)
+═══════════════════════════════════════════════════════════════ */
+.admin-access-bar{display:none;background:#1f2937;border-bottom:1px solid #374151;padding:.5rem 2rem;text-align:center;}
+.admin-access-bar.visible{display:block;}
+.admin-bar-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.admin-bar-inner span{color:#9ca3af;font-size:.78rem;}
+.admin-bar-inner a{color:#a78bfa;font-size:.78rem;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:.3rem;}
+.admin-bar-inner a:hover{color:#c4b5fd;}
+
+/* ═══════════════════════════════════════════════════════════════
+   CTA
+═══════════════════════════════════════════════════════════════ */
+.cta{background:linear-gradient(160deg,var(--dark-amethyst),var(--indigo-ink),var(--indigo-velvet));text-align:center;padding:6rem 2rem;position:relative;overflow:hidden;}
+.cta-orb{position:absolute;width:300px;height:300px;border-radius:50%;filter:blur(100px);opacity:.2;background:var(--mauve-magic);top:50%;left:50%;transform:translate(-50%,-50%);}
+.cta h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);color:var(--white);margin-bottom:1rem;position:relative;z-index:2;}
+.cta p{color:rgba(255,255,255,.6);font-size:1.1rem;margin-bottom:2.5rem;position:relative;z-index:2;}
+.cta .btn-primary{position:relative;z-index:2;}
+.cta-sub{font-size:.8rem!important;color:rgba(255,255,255,.35)!important;margin-top:1rem!important;margin-bottom:0!important;}
+
+/* ═══════════════════════════════════════════════════════════════
+   NEWSLETTER
+═══════════════════════════════════════════════════════════════ */
+.newsletter{background:var(--light-bg);padding:3rem 2rem;}
+.nl-inner{max-width:580px;margin:0 auto;text-align:center;}
+.nl-inner h3{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--dark-amethyst);margin-bottom:.5rem;}
+.nl-inner p{color:var(--text-light);font-size:.95rem;margin-bottom:1.5rem;}
+.nl-form{display:flex;gap:.75rem;flex-wrap:wrap;}
+.nl-input{flex:1;min-width:200px;padding:.85rem 1.25rem;border:1.5px solid #e5e7eb;border-radius:50px;font-size:.95rem;outline:none;transition:border-color var(--transition);}
+.nl-input:focus{border-color:var(--lavender-purple);}
+.nl-btn{background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));color:#fff;border:none;padding:.85rem 2rem;border-radius:50px;font-size:.95rem;font-weight:600;cursor:pointer;transition:all var(--transition);white-space:nowrap;}
+.nl-btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(157,78,221,.4);}
+.nl-note{font-size:.75rem;color:var(--text-light);margin-top:.75rem;}
+
+/* ═══════════════════════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════════════════════ */
+footer{background:var(--dark-amethyst);padding:4rem 2rem 2rem;}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:2.5rem;}
+.footer-brand .logo{margin-bottom:1rem;}
+.footer-brand p{color:rgba(255,255,255,.45);font-size:.9rem;line-height:1.7;max-width:260px;}
+.footer-socials{display:flex;gap:.75rem;margin-top:1.5rem;}
+.footer-socials a{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.5);text-decoration:none;transition:all var(--transition);}
+.footer-socials a:hover{background:var(--indigo-velvet);color:var(--mauve);}
+.footer-col h4{color:var(--white);font-size:.9rem;font-weight:700;margin-bottom:1.25rem;}
+.footer-col a{display:block;color:rgba(255,255,255,.45);text-decoration:none;font-size:.88rem;padding:.3rem 0;transition:color var(--transition);}
+.footer-col a:hover{color:var(--mauve);}
+.footer-bottom{max-width:1200px;margin:3rem auto 0;padding-top:2rem;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-bottom p,.footer-bottom a{color:rgba(255,255,255,.3);font-size:.82rem;text-decoration:none;}
+.footer-bottom a:hover{color:rgba(255,255,255,.6);}
+.footer-trust{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;}
+.trust-badge{display:flex;align-items:center;gap:.3rem;color:rgba(255,255,255,.3);font-size:.75rem;}
+.trust-badge i{font-size:.8rem;}
+
+/* ═══════════════════════════════════════════════════════════════
+   MODALS COMMON
+═══════════════════════════════════════════════════════════════ */
+.modal-overlay{display:none;position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.5);backdrop-filter:blur(4px);align-items:center;justify-content:center;padding:1rem;}
+.modal-overlay.active{display:flex;}
+.modal{background:var(--white);border-radius:var(--radius-lg);max-width:500px;width:100%;padding:2.5rem;text-align:center;position:relative;animation:modalIn .3s ease;}
+.modal-close{position:absolute;top:1rem;right:1rem;width:36px;height:36px;border-radius:50%;border:none;background:var(--light-bg);cursor:pointer;font-size:1rem;color:var(--text-light);transition:background var(--transition);display:flex;align-items:center;justify-content:center;}
+.modal-close:hover{background:#e5e7eb;}
+
+/* ═══════════════════════════════════════════════════════════════
+   AUTH MODAL
+═══════════════════════════════════════════════════════════════ */
+.auth-overlay{display:none;position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:1rem;}
+.auth-overlay.active{display:flex;}
+.auth-box{background:#fff;border-radius:var(--radius-lg);max-width:440px;width:100%;position:relative;animation:modalIn .3s ease;overflow:hidden;}
+.auth-header{background:linear-gradient(135deg,var(--dark-amethyst),var(--indigo-velvet));padding:2rem 2rem 0;text-align:center;color:#fff;}
+.auth-header .logo{justify-content:center;margin-bottom:1.5rem;}
+.auth-tabs{display:flex;margin-top:0;}
+.auth-tab{flex:1;padding:.85rem 1rem;background:rgba(255,255,255,.08);border:none;cursor:pointer;color:rgba(255,255,255,.5);font-size:.9rem;font-weight:600;transition:all var(--transition);}
+.auth-tab.active{background:#fff;color:var(--royal-violet);}
+.auth-tab:first-child{border-radius:10px 0 0 0;}
+.auth-tab:last-child{border-radius:0 10px 0 0;}
+.auth-body{padding:2rem;}
+.auth-form{display:none;}
+.auth-form.active{display:block;}
+.auth-form .form-group{margin-bottom:1rem;}
+.auth-form .form-group label{display:block;font-size:.82rem;font-weight:600;color:var(--dark-amethyst);margin-bottom:.4rem;}
+.auth-form .form-group input{width:100%;padding:.72rem 1rem;border:1.5px solid #e5e7eb;border-radius:10px;font-size:.9rem;outline:none;transition:border-color var(--transition),box-shadow var(--transition);}
+.auth-form .form-group input:focus{border-color:var(--lavender-purple);box-shadow:0 0 0 3px rgba(157,78,221,.1);}
+.auth-submit{width:100%;padding:.9rem;background:linear-gradient(135deg,var(--indigo-velvet),var(--royal-violet));color:#fff;border:none;border-radius:50px;font-size:.95rem;font-weight:600;cursor:pointer;transition:all var(--transition);margin-top:1rem;box-shadow:0 6px 20px rgba(90,24,154,.3);}
+.auth-submit:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(90,24,154,.4);}
+.auth-submit.loading{opacity:.7;pointer-events:none;}
+.auth-divider{display:flex;align-items:center;gap:1rem;margin:1.25rem 0;color:var(--text-light);font-size:.8rem;}
+.auth-divider::before,.auth-divider::after{content:'';flex:1;height:1px;background:#e5e7eb;}
+.social-btn{width:100%;padding:.72rem;background:#fff;border:1.5px solid #e5e7eb;border-radius:10px;cursor:pointer;font-size:.88rem;font-weight:500;display:flex;align-items:center;justify-content:center;gap:.6rem;transition:all var(--transition);color:var(--text-dark);margin-bottom:.5rem;}
+.social-btn:hover{background:var(--light-bg);border-color:var(--lavender-purple);}
+.g-icon{color:#ea4335;}
+.auth-switch{text-align:center;margin-top:1.25rem;font-size:.83rem;color:var(--text-light);}
+.auth-switch a{color:var(--royal-violet);font-weight:600;cursor:pointer;text-decoration:none;}
+.auth-switch a:hover{text-decoration:underline;}
+.forgot-link{display:block;text-align:right;font-size:.78rem;color:var(--lavender-purple);cursor:pointer;margin-top:.25rem;}
+.forgot-link:hover{text-decoration:underline;}
+.terms-row{display:flex;align-items:flex-start;gap:.5rem;margin-top:.5rem;}
+.terms-row input{margin-top:3px;accent-color:var(--lavender-purple);cursor:pointer;}
+.terms-row label{font-size:.8rem;color:var(--text-light);line-height:1.5;cursor:pointer;}
+.terms-row a{color:var(--royal-violet);text-decoration:none;}
+.auth-close-btn{position:absolute;top:1rem;right:1rem;z-index:10;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.15);border:none;cursor:pointer;color:#fff;font-size:.9rem;transition:background var(--transition);display:flex;align-items:center;justify-content:center;}
+.auth-close-btn:hover{background:rgba(255,255,255,.25);}
+.password-strength{height:4px;border-radius:2px;background:#e5e7eb;margin-top:.4rem;overflow:hidden;}
+.password-strength-bar{height:100%;border-radius:2px;transition:width .3s,background .3s;width:0;}
+
+/* ═══════════════════════════════════════════════════════════════
+   JOIN BUSINESS MODAL
+═══════════════════════════════════════════════════════════════ */
+.join-overlay{display:none;position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);align-items:flex-start;justify-content:center;padding:2rem 1rem;overflow-y:auto;}
+.join-overlay.active{display:flex;}
+.join-box{background:#fff;border-radius:var(--radius-lg);max-width:580px;width:100%;animation:modalIn .3s ease;overflow:hidden;position:relative;margin:auto;}
+.join-header{background:linear-gradient(135deg,var(--dark-amethyst),var(--indigo-velvet));padding:2.5rem 2.5rem 2rem;color:#fff;position:relative;}
+.join-header h3{font-family:'Playfair Display',serif;font-size:1.75rem;margin-bottom:.5rem;}
+.join-header p{color:rgba(255,255,255,.65);font-size:.9rem;}
+.join-close-btn{position:absolute;top:1.25rem;right:1.25rem;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.15);border:none;cursor:pointer;color:#fff;font-size:.9rem;transition:background var(--transition);display:flex;align-items:center;justify-content:center;}
+.join-close-btn:hover{background:rgba(255,255,255,.25);}
+.join-body{padding:2rem 2.5rem;}
+.join-pills{display:flex;gap:.75rem;margin-bottom:2rem;flex-wrap:wrap;}
+.j-pill{display:flex;align-items:center;gap:.4rem;background:var(--light-bg);border-radius:50px;padding:.4rem .9rem;font-size:.78rem;color:var(--royal-violet);font-weight:500;}
+.j-pill i{color:var(--lavender-purple);font-size:.7rem;}
+.join-form .form-row-j{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem;}
+.join-form .form-group-j{margin-bottom:.75rem;}
+.join-form .form-group-j label{display:block;font-size:.82rem;font-weight:600;color:var(--dark-amethyst);margin-bottom:.4rem;}
+.join-form .form-group-j input,.join-form .form-group-j select,.join-form .form-group-j textarea{width:100%;padding:.72rem 1rem;border:1.5px solid #e5e7eb;border-radius:10px;font-size:.9rem;outline:none;transition:border-color var(--transition),box-shadow var(--transition);background:#fff;}
+.join-form .form-group-j input:focus,.join-form .form-group-j select:focus,.join-form .form-group-j textarea:focus{border-color:var(--lavender-purple);box-shadow:0 0 0 3px rgba(157,78,221,.1);}
+.join-form .form-group-j textarea{min-height:80px;resize:vertical;}
+.join-terms{display:flex;align-items:flex-start;gap:.5rem;margin-top:.75rem;}
+.join-terms input{margin-top:3px;accent-color:var(--lavender-purple);}
+.join-terms label{font-size:.8rem;color:var(--text-light);line-height:1.5;}
+.join-terms a{color:var(--royal-violet);text-decoration:none;}
+.join-submit{width:100%;padding:.9rem;background:linear-gradient(135deg,var(--dark-amethyst),var(--indigo-velvet));color:#fff;border:none;border-radius:50px;font-size:1rem;font-weight:600;cursor:pointer;transition:all var(--transition);margin-top:1.25rem;box-shadow:0 6px 20px rgba(36,0,70,.25);}
+.join-submit:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(36,0,70,.35);}
+.join-success{display:none;text-align:center;padding:2rem 0;}
+.join-success.show{display:block;}
+.join-form.hidden{display:none;}
+.join-success-icon{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2.5rem;color:#fff;}
+
+/* ── BACK TO TOP ── */
+.back-to-top{position:fixed;bottom:2rem;right:2rem;z-index:500;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--indigo-velvet),var(--lavender-purple));color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1rem;box-shadow:0 6px 20px rgba(90,24,154,.35);opacity:0;transform:translateY(10px);transition:all var(--transition);}
+.back-to-top.visible{opacity:1;transform:translateY(0);}
+.back-to-top:hover{transform:translateY(-3px);}
+
+/* ── TOAST SYSTEM ── */
+#toast-container{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);z-index:9999;display:flex;flex-direction:column;gap:.5rem;align-items:center;pointer-events:none;}
+.toast{background:var(--dark-amethyst);color:#fff;padding:.85rem 1.75rem;border-radius:50px;font-size:.88rem;font-weight:500;box-shadow:0 10px 30px rgba(36,0,70,.35);display:flex;align-items:center;gap:.5rem;opacity:0;transform:translateY(20px);transition:all .3s ease;pointer-events:none;white-space:nowrap;max-width:90vw;}
+.toast.show{opacity:1;transform:translateY(0);}
+.toast.success{background:linear-gradient(135deg,#166534,#16a34a);}
+.toast.error{background:linear-gradient(135deg,#991b1b,#dc2626);}
+.toast.info{background:linear-gradient(135deg,var(--indigo-velvet),var(--royal-violet));}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════════════════════════════ */
+@media(max-width:1100px){
+  .footer-inner{grid-template-columns:1fr 1fr 1fr;}
+  .footer-brand{grid-column:1/-1;}
+}
+@media(max-width:900px){
+  .biz-inner{grid-template-columns:1fr;}
+  .biz-image-wrap img{height:280px;}
+  .biz-image-badge{left:1rem;}
+  .gallery-grid{grid-template-columns:1fr 1fr;height:auto;}
+  .gallery-item{height:220px;}
+}
+@media(max-width:768px){
+  .nav-links,.nav-auth-btns,.btn-jb-nav,.notif-wrap{display:none;}
+  .hamburger{display:flex;}
+  .hero-stats{gap:1.5rem;}
+  .form-row{grid-template-columns:1fr;}
+  .booking-header,.booking-body{padding:2rem 1.5rem;}
+  .steps-line{display:none;}
+  .step-item{gap:1rem;}
+  .step-number{width:44px;height:44px;min-width:44px;font-size:1rem;}
+  .footer-inner{grid-template-columns:1fr;gap:2rem;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+  .biz-inner{grid-template-columns:1fr;}
+  .ps-bar{flex-direction:column;}
+  .ps-btn{width:100%;}
+}
+@media(max-width:480px){
+  .gallery-grid{grid-template-columns:1fr;}
+  .gallery-item{height:200px;}
+  .suburbs-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));}
+  .hero-actions{flex-direction:column;align-items:center;}
+  .services-grid{grid-template-columns:1fr;}
+  .payment-methods{flex-direction:column;}
+  .pm-opt{flex-direction:row;justify-content:flex-start;padding:.75rem 1rem;}
+  .provider-grid{grid-template-columns:1fr;}
+  .nl-form{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+<a href="#provider-search" class="skip-link" tabindex="0">Skip to main content</a>
+<!-- ══ ADMIN BAR (visible to admin users) ══════════════════════ -->
+<div class="admin-access-bar" id="adminBar">
+  <div class="admin-bar-inner">
+    <span><i class="fas fa-shield-halved" style="color:#a78bfa;margin-right:.3rem;"></i> Admin Mode Active — Demo Environment</span>
+    <div style="display:flex;gap:1rem;">
+      <a href="#" onclick="openAdminPanel();return false;"><i class="fas fa-gauge"></i> Admin Dashboard</a>
+      <a href="#" onclick="openProviderPortal();return false;"><i class="fas fa-store"></i> Provider Portal</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ DASHBOARD BANNER (for logged-in users) ══════════════════ -->
+<div class="dashboard-banner" id="dashboardBanner">
+  <div class="db-inner">
+    <div class="db-greeting">
+      <strong id="dbGreetingName">Welcome back!</strong>
+      <span id="dbGreetingTime"></span>
+    </div>
+    <div class="db-quick-actions">
+      <button class="db-qa-btn" onclick="scrollToBooking()"><i class="fas fa-plus" style="margin-right:.3rem;"></i>New Booking</button>
+      <button class="db-qa-btn" onclick="openMyBookings()"><i class="fas fa-calendar-check" style="margin-right:.3rem;"></i>My Bookings</button>
+      <button class="db-qa-btn" onclick="openNotifDropdown()"><i class="fas fa-bell" style="margin-right:.3rem;"></i>Notifications</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ NAV ══════════════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo" aria-label="Schedy Home">
+      <div class="logo-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>Schedy
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links" role="list">
+        <li><a href="#provider-search">Browse</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#locations">Locations</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#booking" class="nav-cta">Book Now</a></li>
+		
+      </ul>
+      <!-- Notification Bell (logged-in only) -->
+      <div class="notif-wrap" id="notifWrap" style="display:none;" role="region" aria-label="Notifications">
+        <button class="notif-btn" id="notifBtn" onclick="toggleNotifDropdown()" aria-label="Notifications">
+          <i class="fas fa-bell"></i>
+          <span class="notif-badge" id="notifBadge" style="display:none;">3</span>
+        </button>
+        <div class="notif-dropdown" id="notifDropdown" role="dialog" aria-label="Notification panel">
+          <div class="notif-header">
+            <h4>Notifications</h4>
+            <button onclick="markAllRead()">Mark all read</button>
+          </div>
+          <div id="notifList"></div>
+          <div class="notif-footer"><a href="#">View all notifications</a></div>
+        </div>
+      </div>
+      <div class="nav-auth-btns" id="navAuthBtns">
+        <button class="btn-ln" onclick="openAuth('login')">Log In</button>
+        <button class="btn-su" onclick="openAuth('signup')">Sign Up</button>
+        <button class="btn-jb-nav" onclick="openJoinBiz()"><i class="fas fa-store" style="margin-right:.35rem;font-size:.75rem;" aria-hidden="true"></i>For Business</button>
+      </div>
+      <div class="user-menu-wrap" id="userMenuWrap" style="display:none;">
+        <button class="user-avatar-btn" id="userAvatarBtn" onclick="toggleUserMenu()" aria-label="User menu" aria-expanded="false"></button>
+        <div class="user-dropdown" id="userDropdown" role="menu">
+          <div class="udrop-name"><strong id="udropName"></strong><span id="udropEmail"></span></div>
+          <a href="#booking" class="udrop-link" onclick="closeUserMenu();scrollToBooking();"><i class="fas fa-calendar-plus" style="color:var(--lavender-purple);" aria-hidden="true"></i> Book Appointment</a>
+          <a href="#" class="udrop-link" onclick="openMyBookings();closeUserMenu();"><i class="fas fa-clock-rotate-left" style="color:var(--lavender-purple);" aria-hidden="true"></i> My Bookings</a>
+          <a href="#" class="udrop-link" onclick="openProfile();closeUserMenu();"><i class="fas fa-user-circle" style="color:var(--lavender-purple);" aria-hidden="true"></i> My Profile</a>
+          <a href="#" class="udrop-link" onclick="closeUserMenu();"><i class="fas fa-gear" style="color:var(--lavender-purple);" aria-hidden="true"></i> Settings</a>
+          <button class="udrop-link logout" onclick="logOut()"><i class="fas fa-right-from-bracket" aria-hidden="true"></i> Log Out</button>
+        </div>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
+    <a href="#provider-search" onclick="closeMobile()">Browse Providers</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#how" onclick="closeMobile()">How It Works</a>
+    <a href="#locations" onclick="closeMobile()">Locations</a>
+    <a href="#faq" onclick="closeMobile()">FAQ</a>
+    <a href="#booking" onclick="closeMobile()">Book Now</a>
+    <div class="mm-btns">
+      <button class="btn-ln" style="flex:1;" onclick="closeMobile();openAuth('login')">Log In</button>
+      <button class="btn-su" style="flex:1;" onclick="closeMobile();openAuth('signup')">Sign Up</button>
+      <button class="btn-jb-nav" style="flex:1;" onclick="closeMobile();openJoinBiz()">For Business</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══════════════════════════════════════════════════════ -->
+<section class="hero" role="banner">
+  <div class="hero-orbs" aria-hidden="true"><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot" aria-hidden="true"></span> Now serving all of Sydney</div>
+    <h1>Book Smarter,<br><span class="gradient-text">Not Harder</span></h1>
+    <p>Schedy makes appointment booking effortless. From salons to consultants, find and book top-rated services across Sydney in seconds.</p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="scrollToBooking()">Book an Appointment</button>
+      <button class="btn-secondary" onclick="scrollToSection('provider-search')">Browse Providers</button>
+    </div>
+    <div class="hero-stats" role="list" aria-label="Schedy statistics">
+      <div class="stat" role="listitem"><div class="stat-num" data-count="50" data-suffix="+">50+</div><div class="stat-label">Suburbs Covered</div></div>
+      <div class="stat" role="listitem"><div class="stat-num">6</div><div class="stat-label">Service Categories</div></div>
+      <div class="stat" role="listitem"><div class="stat-num" data-count="10000" data-suffix="k+" data-divide="1000">10k+</div><div class="stat-label">Bookings Made</div></div>
+      <div class="stat" role="listitem"><div class="stat-num">4.9<span style="font-size:1.2rem;">★</span></div><div class="stat-label">Average Rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALLERY ═══════════════════════════════════════════════════ -->
+<section class="gallery" aria-label="Schedy in action">
+  <div class="gallery-inner">
+    <h2>Schedy in Action</h2>
+    <p>Connecting Sydney with the services they love — every single day.</p>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal">
+        <div class="gallery-tag"><i class="fas fa-mobile-screen-button" style="margin-right:.3rem;" aria-hidden="true"></i> Book on Any Device</div>
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&q=80" alt="Person booking an appointment on a smartphone" loading="lazy" width="900" height="600">
+        <div class="gallery-overlay"><div class="gallery-overlay-txt"><h3>Instant Booking at Your Fingertips</h3><span>Confirm in under 60 seconds</span></div></div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-tag"><i class="fas fa-scissors" style="margin-right:.3rem;" aria-hidden="true"></i> Salon & Grooming</div>
+        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=700&q=80" alt="Professional salon appointment" loading="lazy" width="700" height="467">
+        <div class="gallery-overlay"><div class="gallery-overlay-txt"><h3>Premium Salon Services</h3><span>Top-rated stylists near you</span></div></div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-tag"><i class="fas fa-dumbbell" style="margin-right:.3rem;" aria-hidden="true"></i> Fitness & Training</div>
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700&q=80" alt="Personal fitness training session" loading="lazy" width="700" height="467">
+        <div class="gallery-overlay"><div class="gallery-overlay-txt"><h3>Expert Personal Trainers</h3><span>Achieve your fitness goals</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROVIDER SEARCH ══════════════════════════════════════════ -->
+<section class="provider-search-section" id="provider-search" aria-label="Browse service providers">
+  <div class="ps-wrap">
+    <div class="section-header">
+      <div class="section-tag"><i class="fas fa-search" aria-hidden="true"></i> Browse Providers</div>
+      <h2>Find Your Perfect Provider</h2>
+      <p>Search across hundreds of verified Sydney service providers. Filter by category, suburb, and price.</p>
+    </div>
+    <div class="ps-bar" role="search">
+      <div class="ps-input-wrap">
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <input type="text" class="ps-input" id="providerSearch" placeholder="Search provider name or service…" oninput="filterProviders()" aria-label="Search providers">
+      </div>
+      <select class="ps-select" id="providerCatFilter" onchange="filterProviders()" aria-label="Filter by category">
+        <option value="">All Categories</option>
+        <option>Salon & Grooming</option>
+        <option>Fitness & Training</option>
+        <option>Health & Wellness</option>
+        <option>Education & Tutors</option>
+        <option>Consultants</option>
+        <option>Home Services</option>
+      </select>
+      <select class="ps-select" id="providerSuburbFilter" onchange="filterProviders()" aria-label="Filter by suburb">
+        <option value="">All Suburbs</option>
+      </select>
+      <select class="ps-select" id="providerSortFilter" onchange="filterProviders()" aria-label="Sort results">
+        <option value="rating">Top Rated</option>
+        <option value="price-low">Price: Low–High</option>
+        <option value="price-high">Price: High–Low</option>
+        <option value="bookings">Most Booked</option>
+      </select>
+      <button class="ps-btn" onclick="filterProviders()"><i class="fas fa-sliders-h" style="margin-right:.4rem;" aria-hidden="true"></i>Filter</button>
+    </div>
+    <div class="ps-filter-chips" id="filterChips" role="group" aria-label="Active filters">
+      <button class="filter-chip active" onclick="setRatingFilter(0,this)">All</button>
+      <button class="filter-chip" onclick="setRatingFilter(4.5,this)">★ 4.5+</button>
+      <button class="filter-chip" onclick="setRatingFilter(4,this)">★ 4.0+</button>
+      <button class="filter-chip" onclick="setPriceFilter(100,this)">Under $100</button>
+      <button class="filter-chip" onclick="setAvailFilter(this)">Available Today</button>
+    </div>
+    <p class="ps-results-count" id="psResultsCount" aria-live="polite"></p>
+    <div class="provider-grid" id="providerGrid" aria-label="Provider results"></div>
+    <div class="ps-load-more" id="loadMoreWrap">
+      <button class="btn-load-more" onclick="loadMoreProviders()">Load More Providers</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══════════════════════════════════════════════════ -->
+<section class="services" id="services" aria-label="Service categories">
+  <div class="section-header reveal">
+    <div class="section-tag"><i class="fas fa-sparkles" aria-hidden="true"></i> Our Services</div>
+    <h2>Everything You Need, One Tap Away</h2>
+    <p>Schedy covers the most in-demand service categories across Sydney. Browse and book with confidence.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal" onclick="selectServiceAndScroll('Salon & Grooming')" role="button" tabindex="0" aria-label="Browse Salon & Grooming services">
+      <span class="service-count-badge">47 providers</span>
+      <div class="service-img"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80" alt="Salon and grooming services" loading="lazy" width="600" height="400"></div>
+      <div class="service-icon si-1"><i class="fas fa-scissors" aria-hidden="true"></i></div>
+      <h3>Salon & Grooming</h3>
+      <p>Haircuts, styling, facials, manicures, and full grooming packages from Sydney's best salons.</p>
+      <ul class="service-list"><li>Haircut</li><li>Colour</li><li>Facial</li><li>Nails</li><li>Waxing</li><li>Beard Trim</li></ul>
+    </div>
+    <div class="service-card reveal" onclick="selectServiceAndScroll('Fitness & Training')" role="button" tabindex="0">
+      <span class="service-count-badge">31 providers</span>
+      <div class="service-img"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Fitness and personal training" loading="lazy" width="600" height="400"></div>
+      <div class="service-icon si-2"><i class="fas fa-dumbbell" aria-hidden="true"></i></div>
+      <h3>Fitness & Training</h3>
+      <p>Personal trainers, yoga instructors, pilates sessions, and group fitness classes near you.</p>
+      <ul class="service-list"><li>Personal Training</li><li>Yoga</li><li>Pilates</li><li>HIIT</li><li>Boxing</li></ul>
+    </div>
+    <div class="service-card reveal" onclick="selectServiceAndScroll('Health & Wellness')" role="button" tabindex="0">
+      <span class="service-count-badge">38 providers</span>
+      <div class="service-img"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="Health and wellness services" loading="lazy" width="600" height="400"></div>
+      <div class="service-icon si-3"><i class="fas fa-spa" aria-hidden="true"></i></div>
+      <h3>Health & Wellness</h3>
+      <p>Physiotherapy, massage, acupuncture, chiropractors, and mental health professionals.</p>
+      <ul class="service-list"><li>Physio</li><li>Massage</li><li>Chiro</li><li>Acupuncture</li><li>Psychology</li></ul>
+    </div>
+    <div class="service-card reveal" onclick="selectServiceAndScroll('Education & Tutors')" role="button" tabindex="0">
+      <span class="service-count-badge">26 providers</span>
+      <div class="service-img"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80" alt="Education and tutoring services" loading="lazy" width="600" height="400"></div>
+      <div class="service-icon si-4"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+      <h3>Education & Tutors</h3>
+      <p>Qualified tutors for maths, English, sciences, music, languages, and exam prep.</p>
+      <ul class="service-list"><li>Maths</li><li>English</li><li>Science</li><li>Music</li><li>HSC Prep</li></ul>
+    </div>
+    <div class="service-card reveal" onclick="selectServiceAndScroll('Consultants')" role="button" tabindex="0">
+      <span class="service-count-badge">19 providers</span>
+      <div class="service-img"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80" alt="Business and professional consulting" loading="lazy" width="600" height="400"></div>
+      <div class="service-icon si-5"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
+      <h3>Consultants</h3>
+      <p>Business strategy, financial planning, legal advice, migration agents, and IT consultants.</p>
+      <ul class="service-list"><li>Business</li><li>Finance</li><li>Legal</li><li>Migration</li><li>IT</li></ul>
+    </div>
+    <div class="service-card reveal" onclick="selectServiceAndScroll('Home Services')" role="button" tabindex="0">
+      <span class="service-count-badge">53 providers</span>
+      <div class="service-img"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="Home services and repairs" loading="lazy" width="600" height="400"></div>
+      <div class="service-icon si-6"><i class="fas fa-house-chimney" aria-hidden="true"></i></div>
+      <h3>Home Services</h3>
+      <p>Plumbing, electrical, cleaning, gardening, pest control, and handyman services.</p>
+      <ul class="service-list"><li>Plumbing</li><li>Electrical</li><li>Cleaning</li><li>Gardening</li><li>Pest Control</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS ══════════════════════════════════════════════ -->
+<section class="how-it-works" id="how" aria-label="How Schedy works">
+  <div class="section-header reveal">
+    <div class="section-tag"><i class="fas fa-route" aria-hidden="true"></i> How It Works</div>
+    <h2>Book in 3 Simple Steps</h2>
+    <p>No fuss, no phone calls. Book your next appointment in under a minute.</p>
+  </div>
+  <div class="steps-container">
+    <div class="steps-line" aria-hidden="true"></div>
+    <div class="step-item reveal-left">
+      <div class="step-number" aria-hidden="true">1</div>
+      <div class="step-content">
+        <h3>Choose Your Service</h3>
+        <p>Browse through our six service categories and pick exactly what you need—from a fresh haircut to a business consultation.</p>
+        <div class="step-detail-badge"><i class="fas fa-bolt" aria-hidden="true"></i> 214 services available right now</div>
+      </div>
+    </div>
+    <div class="step-item reveal-left">
+      <div class="step-number" aria-hidden="true">2</div>
+      <div class="step-content">
+        <h3>Select Location & Time</h3>
+        <p>Pick your preferred Sydney suburb and choose from available dates and time slots that suit your schedule perfectly.</p>
+        <div class="step-detail-badge"><i class="fas fa-location-dot" aria-hidden="true"></i> 50+ suburbs across Greater Sydney</div>
+      </div>
+    </div>
+    <div class="step-item reveal-left">
+      <div class="step-number" aria-hidden="true">3</div>
+      <div class="step-content">
+        <h3>Pay & You're Done</h3>
+        <p>Securely pay online or choose to pay on arrival. Receive instant booking confirmation via email and SMS.</p>
+        <div class="step-detail-badge"><i class="fas fa-shield-halved" aria-hidden="true"></i> PCI-DSS compliant · 256-bit SSL</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ LOCATIONS ══════════════════════════════════════════════════ -->
+<section class="locations" id="locations" aria-label="Service locations">
+  <div class="section-header">
+    <div class="section-tag"><i class="fas fa-location-dot" aria-hidden="true"></i> Locations</div>
+    <h2>Serving All Across Sydney</h2>
+    <p>Find services in your suburb. We cover the greater Sydney metropolitan area and beyond.</p>
+  </div>
+  <div class="location-search-wrap" role="search">
+    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+    <input type="text" class="location-search" id="suburbSearch" placeholder="Search your suburb…" oninput="filterSuburbs()" aria-label="Search suburbs">
+  </div>
+  <div class="suburbs-grid" id="suburbsGrid" role="list" aria-label="Available suburbs"></div>
+  <div class="suburb-count" id="suburbCount" aria-live="polite"></div>
+</section>
+
+<!-- ══ FEATURES ══════════════════════════════════════════════════ -->
+<section class="features" id="features" aria-label="Why choose Schedy">
+  <div class="section-header reveal">
+    <div class="section-tag"><i class="fas fa-star" aria-hidden="true"></i> Why Schedy</div>
+    <h2>Built for Your Convenience</h2>
+    <p>Everything you'd expect from a modern booking platform, and more.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-bolt" aria-hidden="true"></i></div><div><h4>Instant Booking</h4><p>No waiting, no callbacks. Confirm your appointment in real-time with our live availability system.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div><div><h4>Verified Providers</h4><p>Every service provider is vetted with identity checks, licence verification, and ongoing review monitoring.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-bell" aria-hidden="true"></i></div><div><h4>Smart Reminders</h4><p>Get timely email and SMS reminders so you never miss an appointment again.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-rotate-left" aria-hidden="true"></i></div><div><h4>Easy Rescheduling</h4><p>Plans changed? Reschedule or cancel with just one tap — up to 24 hours before.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div><div><h4>Mobile Friendly</h4><p>Book from anywhere on any device — fully responsive, PWA-ready design.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-lock" aria-hidden="true"></i></div><div><h4>Secure & Private</h4><p>AES-256 encrypted data stored on Australian servers. Fully Privacy Act compliant.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-star" aria-hidden="true"></i></div><div><h4>Reviews & Ratings</h4><p>Transparent, verified customer reviews help you choose the best provider every time.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-calendar-days" aria-hidden="true"></i></div><div><h4>Calendar Sync</h4><p>Export bookings to Google Calendar, Apple Calendar, or Outlook with a single click.</p></div></div>
+    <div class="feature-item reveal"><div class="feature-icon"><i class="fas fa-headset" aria-hidden="true"></i></div><div><h4>7-Day Support</h4><p>Our friendly Sydney-based team is available 7am–10pm AEST via live chat and email.</p></div></div>
+  </div>
+</section>
+
+<!-- ══ FOR BUSINESS ══════════════════════════════════════════════ -->
+<section class="for-business" id="forbusiness" aria-label="Schedy for businesses">
+  <div class="biz-inner">
+    <div class="biz-content reveal-left">
+      <div class="biz-tag"><i class="fas fa-store" style="font-size:.75rem;" aria-hidden="true"></i> For Service Providers</div>
+      <h2>Grow Your Business with Schedy</h2>
+      <p>Join hundreds of Sydney businesses already using Schedy to manage bookings, reduce no-shows, and reach new customers every day.</p>
+      <ul class="biz-benefits">
+        <li><span class="bi-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span><strong>Free to list</strong> — Get your business on Schedy with no upfront cost.</span></li>
+        <li><span class="bi-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span><strong>Smart scheduling</strong> — Manage your calendar and availability in one place.</span></li>
+        <li><span class="bi-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span><strong>Secure payments</strong> — Accept Stripe, PayID, and cash. Instant payouts.</span></li>
+        <li><span class="bi-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span><strong>Automated reminders</strong> — Reduce no-shows with SMS and email reminders.</span></li>
+        <li><span class="bi-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span><strong>Analytics dashboard</strong> — Track revenue, bookings, and retention at a glance.</span></li>
+        <li><span class="bi-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span><strong>Only 5% commission</strong> — No monthly fees, no hidden charges.</span></li>
+      </ul>
+      <button class="btn-join-biz" onclick="openJoinBiz()"><i class="fas fa-store" aria-hidden="true"></i> Join Schedy – It's Free</button>
+    </div>
+    <div class="biz-image-wrap reveal-right">
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&q=80" alt="Business owner managing their Schedy provider dashboard" loading="lazy" width="800" height="534">
+      <div class="biz-image-badge">
+        <div class="biz-badge-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+        <div class="biz-badge-text"><strong>+40% Revenue</strong><span>Average increase for providers</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ═══════════════════════════════════════════════ -->
+<section class="testimonials" id="testimonials" aria-label="Customer testimonials">
+  <div class="section-header reveal">
+    <div class="section-tag"><i class="fas fa-heart" aria-hidden="true"></i> Testimonials</div>
+    <h2>Loved by Thousands</h2>
+    <p>See what our users have to say about their Schedy experience.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+      <blockquote>"Schedy made booking my weekly PT sessions so easy. I love being able to pick the time that works for me without calling around."</blockquote>
+      <div class="testimonial-author">
+        <div class="author-avatar"><img src="https://images.unsplash.com/photo-1494790108755-2616b612b5bc?w=200&q=80" alt="Jessica M." loading="lazy" width="200" height="200"></div>
+        <div class="author-info"><h5>Jessica M.</h5><span>Bondi Beach</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+      <blockquote>"As a small business owner, Schedy has streamlined my appointment management. Fewer no-shows and happier clients — I can't recommend it enough!"</blockquote>
+      <div class="testimonial-author">
+        <div class="author-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Raj P." loading="lazy" width="200" height="200"></div>
+        <div class="author-info"><h5>Raj P.</h5><span>Parramatta</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="stars" aria-label="4.5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i></div>
+      <blockquote>"I found an amazing massage therapist in my suburb within minutes. The booking and payment process was completely seamless. Highly recommend!"</blockquote>
+      <div class="testimonial-author">
+        <div class="author-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Sarah L." loading="lazy" width="200" height="200"></div>
+        <div class="author-info"><h5>Sarah L.</h5><span>Chatswood</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ════════════════════════════════════════════════════════ -->
+<section class="faq" id="faq" aria-label="Frequently asked questions">
+  <div class="section-header reveal">
+    <div class="section-tag"><i class="fas fa-circle-question" aria-hidden="true"></i> FAQ</div>
+    <h2>Frequently Asked Questions</h2>
+    <p>Got questions? We've got answers. If you can't find what you're looking for, contact our support team.</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>Is Schedy free for customers to use?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Yes! Schedy is completely free for customers. You can browse services, compare providers, and book appointments at no cost. You only pay for the actual service you book.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>How do I cancel or reschedule my appointment?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>You can cancel or reschedule any appointment from your Schedy account up to 24 hours before your scheduled time. Simply log in, go to "My Bookings", and select modify or cancel. Cancellations within 24 hours may be subject to the provider's cancellation policy.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>Are service providers on Schedy verified?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Absolutely. Every provider goes through identity checks, licence verification (where applicable), and customer review screening. We continuously monitor provider performance to maintain quality standards.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>What payment methods does Schedy accept?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Schedy accepts all major credit and debit cards (Visa, Mastercard, Amex) via Stripe, PayID, and cash directly to the provider on arrival. All online payments are secured with 256-bit SSL encryption and are PCI-DSS compliant.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>How far in advance can I book an appointment?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>You can book appointments up to 3 months in advance, with a minimum of 24 hours notice. Some providers may have different booking windows, which will be clearly displayed on their profile.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>Will I receive a booking confirmation?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Yes! Immediately after booking, you'll receive a detailed confirmation email with all appointment details, provider contact information, and a calendar invite. You'll also receive an SMS reminder 24 hours before your appointment.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>How do I list my business on Schedy?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Click "For Business" or "Join Schedy" anywhere on the page and complete the short registration form. Our team will review your application and get your listing live within 24–48 hours. It's completely free to get started!</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>What commission does Schedy charge providers?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Schedy operates on a low, flat commission of 5% per completed booking. There are no monthly fees, no setup costs, and no hidden charges. You only pay when you earn.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>Is my personal data secure?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Your privacy is our top priority. All personal data is encrypted using AES-256 and stored on Australian servers. We are fully compliant with the Australian Privacy Act 1988 and never sell or share your data with third parties.</p></div></div>
+    <div class="faq-item"><button class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>How do I contact Schedy support?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Our friendly support team is available via live chat (7am–10pm AEST), email at support@schedy.com.au, or through our Help Centre. We typically respond within 2 hours during business hours.</p></div></div>
+  </div>
+</section>
+
+<!-- ══ BOOKING ════════════════════════════════════════════════════ -->
+<section class="booking" id="booking" aria-label="Book an appointment">
+  <div class="section-header reveal">
+    <div class="section-tag"><i class="fas fa-calendar-plus" aria-hidden="true"></i> Book Now</div>
+    <h2>Schedule Your Appointment</h2>
+    <p>Fill in the details below and we'll have you booked in no time.</p>
+  </div>
+  <div class="booking-wrapper">
+    <div class="processing-anim" id="processingAnim" role="status" aria-label="Processing payment">
+      <div class="processing-spinner" aria-hidden="true"></div>
+      <h4>Processing Your Booking…</h4>
+      <p>Please do not close this page.</p>
+      <div class="processing-steps">
+        <div class="proc-step done" id="proc1"><i class="fas fa-check-circle"></i> Validating payment details</div>
+        <div class="proc-step active-step" id="proc2"><i class="fas fa-circle-notch fa-spin"></i> Securing your time slot</div>
+        <div class="proc-step" id="proc3"><i class="fas fa-circle"></i> Sending confirmation email</div>
+        <div class="proc-step" id="proc4"><i class="fas fa-circle"></i> Finalising booking</div>
+      </div>
+    </div>
+    <div class="booking-header">
+      <h3>New Appointment</h3>
+      <p>Complete the steps below to confirm your booking.</p>
+      <div class="booking-progress" role="list" aria-label="Booking progress">
+        <div class="progress-step active" id="prog1" role="listitem"><span>Service</span></div>
+        <div class="progress-step" id="prog2" role="listitem"><span>Schedule</span></div>
+        <div class="progress-step" id="prog3" role="listitem"><span>Details</span></div>
+        <div class="progress-step" id="prog4" role="listitem"><span>Payment</span></div>
+        <div class="progress-step" id="prog5" role="listitem"><span>Confirm</span></div>
+      </div>
+    </div>
+  
+      <div class="booking-body" aria-live="polite" aria-relevant="additions text"></div>
+
+      <!-- Step 1: Service -->
+      <div class="form-step active" id="step1">
+        <div class="form-group">
+          <label for="serviceCategory">Service Category <span style="color:var(--error);">*</span></label>
+          <select id="serviceCategory" aria-required="true">
+            <option value="">Select a category...</option>
+            <option>Salon & Grooming</option><option>Fitness & Training</option><option>Health & Wellness</option>
+            <option>Education & Tutors</option><option>Consultants</option><option>Home Services</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="specificService">Specific Service <span style="color:var(--error);">*</span></label>
+          <select id="specificService" aria-required="true"><option value="">Choose category first...</option></select>
+        </div>
+        <div class="form-group">
+          <label for="bookingSuburb">Location (Sydney Suburb) <span style="color:var(--error);">*</span></label>
+          <select id="bookingSuburb" aria-required="true"><option value="">Select suburb...</option></select>
+        </div>
+        <div class="form-group" id="providerSelectGroup" style="display:none;">
+          <label for="providerSelect">Preferred Provider (optional)</label>
+          <select id="providerSelect"><option value="">Any available provider</option></select>
+          <p class="field-hint">Leave blank to be matched with the first available provider.</p>
+        </div>
+        <div class="form-nav" style="justify-content:flex-end;">
+          <button class="btn-next" onclick="nextStep(1)">Continue <i class="fas fa-arrow-right" style="margin-left:.4rem;font-size:.82rem;" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <!-- Step 2: Schedule -->
+      <div class="form-step" id="step2">
+        <div class="form-row" style="margin-bottom:1.25rem;">
+          <div class="form-group">
+            <label for="bookingDate">Preferred Date <span style="color:var(--error);">*</span></label>
+            <input type="date" id="bookingDate" aria-required="true" onchange="refreshTimeSlots()">
+          </div>
+          <div class="form-group" style="display:flex;flex-direction:column;justify-content:flex-end;">
+            <label style="margin-bottom:.5rem;font-size:.82rem;color:var(--text-light);">Availability: <strong style="color:var(--indigo-velvet);" id="availLabel">High</strong></label>
+            <div style="background:var(--light-bg);border-radius:10px;padding:.6rem 1rem;font-size:.82rem;color:var(--text-light);" id="availBadge">
+              <i class="fas fa-circle-check" style="color:#22c55e;margin-right:.3rem;" aria-hidden="true"></i> <span id="availCount">18 slots available</span>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Available Time Slots <span style="color:var(--error);">*</span></label>
+          <div class="time-slots" id="timeSlots" role="group" aria-label="Select a time slot"></div>
+        </div>
+        <div class="form-nav">
+          <button class="btn-back" onclick="prevStep(2)"><i class="fas fa-arrow-left" style="margin-right:.4rem;font-size:.82rem;" aria-hidden="true"></i> Back</button>
+          <button class="btn-next" onclick="nextStep(2)">Continue <i class="fas fa-arrow-right" style="margin-left:.4rem;font-size:.82rem;" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <!-- Step 3: Details -->
+      <div class="form-step" id="step3">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name <span style="color:var(--error);">*</span></label>
+            <input type="text" id="firstName" placeholder="John" autocomplete="given-name" aria-required="true" oninput="validateField(this, function(v) { return v.length >= 2; })">
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Doe" autocomplete="family-name">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email <span style="color:var(--error);">*</span></label>
+            <input type="email" id="email" placeholder="john@example.com" autocomplete="email" aria-required="true" oninput="validateEmail(this)">
+            <p class="field-hint">Confirmation will be sent here.</p>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone <span style="color:var(--error);">*</span></label>
+            <input type="tel" id="phone" placeholder="04XX XXX XXX" autocomplete="tel" aria-required="true" oninput="formatPhone(this); validateField(this, function(v) { return v.replace(/\s/g,'').length >= 10; })">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="notes">Additional Notes (optional)</label>
+          <textarea id="notes" placeholder="Any special requests or information for your provider…"></textarea>
+        </div>
+        <div class="form-nav">
+          <button class="btn-back" onclick="prevStep(3)"><i class="fas fa-arrow-left" style="margin-right:.4rem;font-size:.82rem;" aria-hidden="true"></i> Back</button>
+          <button class="btn-next" onclick="nextStep(3)">Proceed to Payment <i class="fas fa-credit-card" style="margin-left:.4rem;font-size:.82rem;" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <!-- Step 4: Payment -->
+      <div class="form-step" id="step4">
+        <div class="payment-summary-mini">
+          <div class="ps-details">
+            <strong id="payService">–</strong>
+            <span id="payDetails">–</span>
+          </div>
+          <div class="ps-price" id="payPrice">$0</div>
+        </div>
+        <p class="payment-methods-label">Select Payment Method</p>
+        <div class="payment-methods" role="group" aria-label="Payment method">
+          <div class="pm-opt selected" id="pm-card" onclick="selectPayMethod('card')" role="radio" aria-checked="true" tabindex="0"><i class="fas fa-credit-card" aria-hidden="true"></i> Credit/Debit Card</div>
+          <div class="pm-opt" id="pm-payid" onclick="selectPayMethod('payid')" role="radio" aria-checked="false" tabindex="0"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i> PayID</div>
+          <div class="pm-opt" id="pm-cash" onclick="selectPayMethod('cash')" role="radio" aria-checked="false" tabindex="0"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Pay on Arrival</div>
+        </div>
+        <div class="card-visual" id="cardVisual" aria-label="Card preview" aria-hidden="true">
+          <div class="card-chip" aria-hidden="true"></div>
+          <div class="card-number-disp" id="cardNumDisp">•••• •••• •••• ••••</div>
+          <div class="card-bottom">
+            <div><div class="card-lb">Card Holder</div><div class="card-vl" id="cardNameDisp">FULL NAME</div></div>
+            <div><div class="card-lb">Expires</div><div class="card-vl" id="cardExpDisp">MM/YY</div></div>
+          </div>
+          <div class="card-brand" id="cardBrandIcon"><i class="fab fa-cc-visa" aria-hidden="true"></i></div>
+        </div>
+        <div class="payment-form-fields visible" id="cardFormFields">
+          <div class="form-group">
+            <label for="cardNumber">Card Number <span style="color:var(--error);">*</span></label>
+            <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" oninput="formatCardNum(this)" inputmode="numeric" autocomplete="cc-number">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cardHolder">Cardholder Name <span style="color:var(--error);">*</span></label>
+              <input type="text" id="cardHolder" placeholder="John Doe" oninput="updateCardDisplay()" autocomplete="cc-name">
+            </div>
+            <div class="form-group">
+              <label for="cardExpiry">Expiry Date <span style="color:var(--error);">*</span></label>
+              <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5" oninput="formatExpiry(this)" inputmode="numeric" autocomplete="cc-exp">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cardCVV">CVV <span style="color:var(--error);">*</span></label>
+              <input type="password" id="cardCVV" placeholder="•••" maxlength="4" inputmode="numeric" autocomplete="cc-csc">
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-end;padding-bottom:.25rem;">
+              <span style="font-size:.78rem;color:var(--text-light);"><i class="fas fa-circle-info" style="margin-right:.3rem;color:var(--lavender-purple);" aria-hidden="true"></i>3 digits on back of card</span>
+            </div>
+          </div>
+        </div>
+        <div class="payid-info" id="payidInfo">
+          <i class="fas fa-mobile-screen-button" aria-hidden="true"></i>
+          <p><strong>Pay via PayID</strong>Send payment via your bank app to:<br><strong style="color:var(--royal-violet);font-size:1.1rem;">payments@schedy.com.au</strong><br><br>Use your booking reference as the description. Confirmed within minutes.</p>
+        </div>
+        <div class="cash-info" id="cashInfo">
+          <i class="fas fa-hand-holding-dollar" aria-hidden="true"></i>
+          <p><strong>Pay on Arrival</strong>Your appointment is confirmed immediately. Pay the provider directly when you arrive. Please bring the exact amount or a card.</p>
+        </div>
+        <div class="secure-badges" aria-label="Security certifications">
+          <div class="secure-badge"><i class="fas fa-lock" aria-hidden="true"></i> 256-bit SSL</div>
+          <div class="secure-badge"><i class="fas fa-shield-halved" aria-hidden="true"></i> Secure Checkout</div>
+          <div class="secure-badge"><i class="fas fa-circle-check" aria-hidden="true"></i> PCI Compliant</div>
+          <div class="secure-badge"><i class="fab fa-cc-visa" style="color:#1a1f71;font-size:.9rem;" aria-label="Visa accepted"></i></div>
+          <div class="secure-badge"><i class="fab fa-cc-mastercard" style="color:#eb001b;font-size:.9rem;" aria-label="Mastercard accepted"></i></div>
+          <div class="secure-badge"><i class="fab fa-cc-amex" style="color:#2557a7;font-size:.9rem;" aria-label="Amex accepted"></i></div>
+        </div>
+        <div class="form-nav">
+          <button class="btn-back" onclick="prevStep(4)"><i class="fas fa-arrow-left" style="margin-right:.4rem;font-size:.82rem;" aria-hidden="true"></i> Back</button>
+          <button class="btn-next" id="payBtn" onclick="submitPayment()"><i class="fas fa-lock" style="margin-right:.4rem;font-size:.82rem;" aria-hidden="true"></i> Pay Securely</button>
+        </div>
+      </div>
+
+      <!-- Step 5: Confirm -->
+      <div class="form-step" id="step5">
+        <div class="confirmation-box" id="reviewBox">
+          <h3 style="margin-bottom:1rem;">Review Your Booking</h3>
+          <div class="booking-summary" id="bookingSummary"></div>
+          <div class="form-nav" style="margin-top:2rem;">
+            <button class="btn-back" onclick="prevStep(5)"><i class="fas fa-arrow-left" style="margin-right:.4rem;font-size:.82rem;" aria-hidden="true"></i> Back</button>
+            <button class="btn-next" onclick="confirmBooking()"><i class="fas fa-check" style="margin-right:.4rem;font-size:.82rem;" aria-hidden="true"></i> Confirm Booking</button>
+          </div>
+        </div>
+        <div class="confirmation-box" id="confirmBox" style="display:none;">
+          <div class="confirm-icon"><i class="fas fa-check" aria-hidden="true"></i></div>
+          <h3>Booking Confirmed! 🎉</h3>
+          <p>Your appointment has been booked and payment processed. A confirmation has been sent to your email and phone.</p>
+          <div class="booking-ref" id="bookingRef"><i class="fas fa-hashtag" aria-hidden="true"></i> <span id="bookingRefNum"></span></div>
+          <div class="booking-summary" id="confirmSummary"></div>
+          <div style="display:flex;gap:.75rem;margin-top:2rem;flex-wrap:wrap;justify-content:center;">
+            <button class="btn-primary" onclick="addToCalendar()"><i class="fas fa-calendar-plus" style="margin-right:.4rem;" aria-hidden="true"></i>Add to Calendar</button>
+            <button class="btn-secondary" style="border:1.5px solid var(--lavender-purple);color:var(--royal-violet);background:transparent;" onclick="resetBooking()">Book Another</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ NEWSLETTER ══════════════════════════════════════════════════ -->
+<section class="newsletter" aria-label="Newsletter signup">
+  <div class="nl-inner reveal">
+    <h3>Stay in the Loop</h3>
+    <p>Get new provider alerts, special offers, and Sydney service tips in your inbox.</p>
+    <form class="nl-form" onsubmit="subscribeNewsletter(event)" novalidate>
+      <input type="email" class="nl-input" id="nlEmail" placeholder="Enter your email…" aria-label="Email address for newsletter" required>
+      <button type="submit" class="nl-btn">Subscribe <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+    </form>
+    <p class="nl-note">No spam, ever. Unsubscribe anytime. Privacy Act compliant.</p>
+  </div>
+</section>
+
+<!-- ══ CTA ════════════════════════════════════════════════════════ -->
+<section class="cta" aria-label="Call to action">
+  <div class="cta-orb" aria-hidden="true"></div>
+  <h2>Ready to Simplify Your Schedule?</h2>
+  <p>Join thousands of Sydneysiders already using Schedy.</p>
+  <button class="btn-primary" onclick="scrollToBooking()">Get Started – It's Free</button>
+  <p class="cta-sub">No account required to browse. Sign up in 30 seconds.</p>
+</section>
+
+<!-- ══ FOOTER ═════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo" aria-label="Schedy Home"><div class="logo-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>Schedy</a>
+      <p>The simplest way to book appointments across Sydney. Built with care for both customers and service providers.</p>
+      <div class="footer-socials" aria-label="Social media links">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#">Salon & Grooming</a><a href="#">Fitness & Training</a><a href="#">Health & Wellness</a>
+      <a href="#">Education & Tutors</a><a href="#">Consultants</a><a href="#">Home Services</a>
+    </div>
+    <div class="footer-col">
+      <h4>For Business</h4>
+      <a href="#" onclick="openJoinBiz();return false;">Join Schedy</a>
+      <a href="#" onclick="openProviderPortal();return false;">Provider Dashboard</a>
+      <a href="#">Pricing & Plans</a><a href="#">Business Blog</a><a href="#">Success Stories</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a><a href="#">Careers</a><a href="#">Blog</a><a href="#">Press</a><a href="#">Partners</a><a href="#">Accessibility</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Help Centre</a><a href="#">Contact Us</a><a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a><a href="#">Cancellation Policy</a><a href="#">Sitemap</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Schedy Pty Ltd ABN 12 345 678 901. All rights reserved.</p>
+    <div class="footer-trust" aria-label="Trust badges">
+      <div class="trust-badge"><i class="fas fa-shield-halved" aria-hidden="true"></i> SSL Secured</div>
+      <div class="trust-badge"><i class="fas fa-flag-australia" aria-hidden="true"></i> Australian Owned</div>
+      <div class="trust-badge"><i class="fas fa-lock" aria-hidden="true"></i> Privacy Act Compliant</div>
+    </div>
+    <p>Made with <i class="fas fa-heart" style="color:var(--mauve-magic);" aria-hidden="true"></i> in Sydney, Australia</p>
+  </div>
+</footer>
+
+<!-- ══ BACK TO TOP ════════════════════════════════════════════════ -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top" title="Back to top">
+  <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+
+<!-- ══ TOAST CONTAINER ════════════════════════════════════════════ -->
+<div id="toast-container" role="region" aria-label="Notifications" aria-live="polite"></div>
+
+<!-- ══ COOKIE BANNER ══════════════════════════════════════════════ -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <div class="cookie-text">
+    <p><strong style="color:#fff;">🍪 We use cookies</strong> to enhance your experience, analyse site traffic, and personalise content. By clicking "Accept All", you consent to our use of cookies as described in our <a href="#">Privacy Policy</a>. You can also manage your preferences.</p>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn-cookie-decline" onclick="declineCookies()">Essentials Only</button>
+    <button class="btn-cookie-accept" onclick="acceptCookies()">Accept All</button>
+  </div>
+</div>
+
+<!-- ══ ALERT MODAL ════════════════════════════════════════════════ -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-label="Alert">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- ══ AUTH MODAL ════════════════════════════════════════════════ -->
+<div class="auth-overlay" id="authOverlay" role="dialog" aria-modal="true" aria-label="Sign in or create account">
+  <div class="auth-box">
+    <button class="auth-close-btn" onclick="closeAuth()" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+    <div class="auth-header">
+      <a href="#" class="logo" style="justify-content:center;margin-bottom:1.5rem;" aria-label="Schedy">
+        <div class="logo-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>Schedy
+      </a>
+      <div class="auth-tabs" role="tablist">
+        <button class="auth-tab active" id="loginTab" onclick="switchAuthTab('login')" role="tab" aria-selected="true" aria-controls="loginForm">Log In</button>
+        <button class="auth-tab" id="signupTab" onclick="switchAuthTab('signup')" role="tab" aria-selected="false" aria-controls="signupForm">Sign Up</button>
+      </div>
+    </div>
+    <div class="auth-body">
+      <!-- Login Form -->
+      <div class="auth-form active" id="loginForm" role="tabpanel" aria-labelledby="loginTab">
+        <button class="social-btn" onclick="socialLogin('Google')"><i class="fab fa-google g-icon" aria-hidden="true"></i> Continue with Google</button>
+        <button class="social-btn" onclick="socialLogin('Apple')"><i class="fab fa-apple" style="font-size:1.1rem;" aria-hidden="true"></i> Continue with Apple</button>
+        <div class="auth-divider">or sign in with email</div>
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" placeholder="john@example.com" autocomplete="email" aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="••••••••" autocomplete="current-password" aria-required="true">
+          <span class="forgot-link" onclick="forgotPassword()" role="button" tabindex="0">Forgot password?</span>
+        </div>
+        <button class="auth-submit" id="loginSubmitBtn" onclick="submitLogin()">Log In to Schedy</button>
+        <div class="auth-switch">Don't have an account? <a onclick="switchAuthTab('signup')" role="button" tabindex="0">Sign up free</a></div>
+      </div>
+      <!-- Signup Form -->
+      <div class="auth-form" id="signupForm" role="tabpanel" aria-labelledby="signupTab">
+        <button class="social-btn" onclick="socialLogin('Google')"><i class="fab fa-google g-icon" aria-hidden="true"></i> Sign up with Google</button>
+        <div class="auth-divider">or create an account</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;">
+          <div class="form-group"><label for="signupFirst">First Name</label><input type="text" id="signupFirst" placeholder="John" autocomplete="given-name" aria-required="true"></div>
+          <div class="form-group"><label for="signupLast">Last Name</label><input type="text" id="signupLast" placeholder="Doe" autocomplete="family-name"></div>
+        </div>
+        <div class="form-group"><label for="signupEmail">Email Address</label><input type="email" id="signupEmail" placeholder="john@example.com" autocomplete="email" aria-required="true"></div>
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <input type="password" id="signupPassword" placeholder="Min. 8 characters" autocomplete="new-password" aria-required="true" oninput="checkPasswordStrength(this)">
+          <div class="password-strength"><div class="password-strength-bar" id="pwStrengthBar"></div></div>
+        </div>
+        <div class="form-group"><label for="signupConfirm">Confirm Password</label><input type="password" id="signupConfirm" placeholder="Repeat password" autocomplete="new-password" aria-required="true"></div>
+        <div class="terms-row">
+          <input type="checkbox" id="signupTerms">
+          <label for="signupTerms">I agree to Schedy's <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+        </div>
+        <button class="auth-submit" id="signupSubmitBtn" onclick="submitSignup()">Create My Account</button>
+        <div class="auth-switch">Already have an account? <a onclick="switchAuthTab('login')" role="button" tabindex="0">Log in</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ JOIN BUSINESS MODAL ════════════════════════════════════════ -->
+<div class="join-overlay" id="joinOverlay" role="dialog" aria-modal="true" aria-label="Join Schedy as a provider">
+  <div class="join-box">
+    <div class="join-header">
+      <button class="join-close-btn" onclick="closeJoinBiz()" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+      <h3>Join Schedy as a Provider</h3>
+      <p>List your business for free and start receiving bookings today.</p>
+    </div>
+    <div class="join-body">
+      <div class="join-pills">
+        <div class="j-pill"><i class="fas fa-check" aria-hidden="true"></i> Free to list</div>
+        <div class="j-pill"><i class="fas fa-check" aria-hidden="true"></i> No setup fees</div>
+        <div class="j-pill"><i class="fas fa-check" aria-hidden="true"></i> 5% commission only</div>
+        <div class="j-pill"><i class="fas fa-check" aria-hidden="true"></i> Live in 48 hrs</div>
+      </div>
+      <div class="join-form" id="joinForm">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem;">
+          <div class="form-group-j join-form"><label>Business Name *</label><input type="text" id="bizName" placeholder="e.g. The Style Studio"></div>
+          <div class="form-group-j join-form"><label>Category *</label>
+            <select id="bizCategory"><option value="">Select category...</option>
+              <option>Salon & Grooming</option><option>Fitness & Training</option><option>Health & Wellness</option>
+              <option>Education & Tutors</option><option>Consultants</option><option>Home Services</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem;">
+          <div class="form-group-j join-form"><label>Owner's Name *</label><input type="text" id="bizOwner" placeholder="Jane Smith"></div>
+          <div class="form-group-j join-form"><label>Suburb *</label><select id="bizSuburb"><option value="">Select suburb...</option></select></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:.75rem;">
+          <div class="form-group-j join-form"><label>Email *</label><input type="email" id="bizEmail" placeholder="jane@studio.com.au"></div>
+          <div class="form-group-j join-form"><label>Phone *</label><input type="tel" id="bizPhone" placeholder="04XX XXX XXX"></div>
+        </div>
+        <div class="form-group-j join-form" style="margin-bottom:.75rem;"><label>ABN (optional)</label><input type="text" id="bizABN" placeholder="12 345 678 901" maxlength="14"></div>
+        <div class="form-group-j join-form" style="margin-bottom:.75rem;"><label>Website (optional)</label><input type="url" id="bizWebsite" placeholder="https://yourbusiness.com.au"></div>
+        <div class="form-group-j join-form"><label>Tell us about your business</label><textarea id="bizDesc" placeholder="Brief description of your services, experience, and what makes you stand out…"></textarea></div>
+        <div class="join-terms">
+          <input type="checkbox" id="joinTerms">
+          <label for="joinTerms">I agree to Schedy's <a href="#">Provider Terms</a>, <a href="#">Privacy Policy</a>, and confirm all information is accurate.</label>
+        </div>
+        <button class="join-submit" onclick="submitJoinBiz()"><i class="fas fa-store" style="margin-right:.5rem;" aria-hidden="true"></i> List My Business on Schedy</button>
+      </div>
+      <div class="join-success" id="joinSuccess">
+        <div class="join-success-icon"><i class="fas fa-party-horn" aria-hidden="true"></i></div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--dark-amethyst);margin-bottom:.5rem;">You're on the list!</h3>
+        <p style="color:var(--text-light);line-height:1.7;margin-bottom:1.5rem;">Thanks for joining Schedy! Our team will review your application and have your listing live within 24–48 hours. We'll be in touch at the email you provided.</p>
+        <button class="btn-primary" onclick="closeJoinBiz()">Back to Schedy</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ MY BOOKINGS MODAL ═══════════════════════════════════════════ -->
+<div class="mybookings-overlay" id="mybookingsOverlay" role="dialog" aria-modal="true" aria-label="My bookings">
+  <div class="mybookings-box">
+    <div class="mb-header">
+      <h3>My Bookings</h3>
+      <button class="mb-close" onclick="closeMyBookings()" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <div class="mb-body">
+      <div class="mb-tabs" role="tablist">
+        <button class="mb-tab active" onclick="switchBookingTab('upcoming', this)" role="tab" aria-selected="true">Upcoming</button>
+        <button class="mb-tab" onclick="switchBookingTab('past', this)" role="tab" aria-selected="false">Past</button>
+        <button class="mb-tab" onclick="switchBookingTab('cancelled', this)" role="tab" aria-selected="false">Cancelled</button>
+      </div>
+      <div id="mbContent" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════════
+//  DATA
+// ═══════════════════════════════════════════════════════════════
+const sydneySuburbs = [
+"Alexandria","Alfords Point","Allawah","Annandale","Arncliffe","Artarmon","Ashbury","Ashfield","Auburn","Avalon Beach",
+"Balgowlah","Balmain","Banksia","Bankstown","Barangaroo","Bass Hill","Baulkham Hills","Beacon Hill","Beaconsfield","Beaumont Hills",
+"Belfield","Bella Vista","Bellevue Hill","Belmore","Berala","Berowra","Beverly Hills","Bexley","Birchgrove","Blacktown",
+"Blakehurst","Bondi","Bondi Beach","Bondi Junction","Bonnyrigg","Botany","Breakfast Point","Brighton-Le-Sands","Bronte","Brookvale",
+"Burraneer","Burwood","Cabramatta","Cammeray","Camperdown","Campbelltown","Campsie","Canada Bay","Canterbury","Carlingford",
+"Caringbah","Castle Hill","Casula","Cecil Hills","Centennial Park","Chatswood","Cherrybrook","Chester Hill","Chippendale","Chiswick",
+"Circular Quay","Clovelly","Clyde","Coogee","Collaroy","Concord","Condell Park","Connells Point","Cremorne","Cronulla",
+"Crows Nest","Croydon","Curl Curl","Darling Point","Darlinghurst","Darlington","Davidson","Dee Why","Denistone","Dolls Point",
+"Double Bay","Dover Heights","Drummoyne","Dulwich Hill","Dundas","Dural","Earlwood","East Hills","Eastwood","Edgecliff",
+"Elanora Heights","Elizabeth Bay","Enfield","Engadine","Emu Plains","Enmore","Epping","Ermington","Erskineville","Fairfield",
+"Fairlight","Five Dock","Forest Lodge","Forestville","Frenchs Forest","Freshwater","Gladesville","Glebe","Glenfield","Glenmore Park",
+"Gordon","Granville","Greenacre","Greenwich","Gregory Hills","Guildford","Gymea","Haberfield","Harris Park","Haymarket",
+"Heathcote","Homebush","Hornsby","Hoxton Park","Hurstville","Ingleburn","Jordan Springs","Kellyville","Kensington","Killara",
+"Kings Cross","Kingsford","Kingsgrove","Kingswood","Kirrawee","Kirribilli","Kogarah","Lakemba","Lane Cove","Leichhardt",
+"Leppington","Lewisham","Lidcombe","Lindfield","Liverpool","Loftus","Longueville","Macquarie Park","Manly","Marrickville",
+"Marsfield","Mascot","Matraville","Meadowbank","Menai","Merrylands","Millers Point","Milperra","Milsons Point","Miranda",
+"Minto","Monterey","Moore Park","Moorebank","Mosman","Mount Druitt","Narellan","Naremburn","Narrabeen","Narwee",
+"Neutral Bay","Newington","Newport","Newtown","North Bondi","North Manly","North Parramatta","North Ryde","North Sydney",
+"North Strathfield","Northbridge","Norwest","Oakhurst","Oatley","Olympic Park","Oran Park","Paddington","Padstow","Palm Beach",
+"Panania","Parramatta","Peakhurst","Pendle Hill","Pennant Hills","Penrith","Penshurst","Petersham","Potts Point","Prestons",
+"Prospect","Punchbowl","Putney","Pymble","Pyrmont","Quakers Hill","Randwick","Redfern","Regents Park","Revesby",
+"Rhodes","Riverstone","Riverwood","Rockdale","Rose Bay","Rosebery","Rosehill","Roseville","Rouse Hill","Rozelle",
+"Russell Lea","Ryde","Sans Souci","Schofields","Seaforth","Seven Hills","Silverwater","Smithfield","St Ives","St Leonards",
+"St Marys","St Peters","Stanmore","Strathfield","Summer Hill","Surry Hills","Sutherland","Sylvania","Sydney CBD","Sydenham",
+"Tamarama","Tempe","The Rocks","Thornleigh","Toongabbie","Turramurra","Ultimo","Vaucluse","Villawood","Wahroonga",
+"Waitara","Wakeley","Warriewood","Waterloo","Watsons Bay","Wattle Grove","Waverley","Waverton","Wentworth Point",
+"Wentworthville","West Hoxton","West Pennant Hills","West Ryde","Westmead","Wetherill Park","Willoughby","Windsor",
+"Winston Hills","Wolli Creek","Wollstonecraft","Woollahra","Woolloomooloo","Woolwich","Yagoona","Yowie Bay","Zetland"
+];
+
+const serviceOptions = {
+  "Salon & Grooming":["Haircut & Styling","Hair Colouring","Blow Dry","Beard Trim","Facial Treatment","Manicure","Pedicure","Waxing","Eyebrow Threading","Bridal Makeup"],
+  "Fitness & Training":["Personal Training","Yoga Class","Pilates Session","HIIT Workout","Boxing Training","CrossFit","Swimming Coaching","Group Fitness","Strength Training","Stretching & Mobility"],
+  "Health & Wellness":["Physiotherapy","Remedial Massage","Chiropractic","Acupuncture","Psychology Session","Nutrition Consultation","Osteopathy","Sports Massage","Mental Health Counselling","Meditation & Mindfulness"],
+  "Education & Tutors":["Maths Tutoring","English Tutoring","Science Tutoring","HSC Preparation","Music Lessons","Language Classes","Coding Lessons","Essay Writing Help","Exam Prep","Primary School Tutoring"],
+  "Consultants":["Business Strategy","Financial Planning","Legal Consultation","Migration Agent","IT Consulting","Tax Accounting","Marketing Strategy","HR Consulting","Real Estate Advice","Insurance Review"],
+  "Home Services":["Plumbing","Electrical Work","House Cleaning","Gardening & Lawn","Pest Control","Handyman","Painting","Locksmith","Air Conditioning Service","Carpet Cleaning"]
+};
+
+const servicePrices = {
+  "Salon & Grooming":65,"Fitness & Training":85,"Health & Wellness":95,
+  "Education & Tutors":70,"Consultants":150,"Home Services":120
+};
+
+// ── MOCK PROVIDERS DATABASE ──
+const providerImages = [
+  "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80",
+  "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80",
+  "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80",
+  "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80",
+  "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80",
+  "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80",
+  "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80",
+  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80"
+];
+
+const providerNames = [
+  "The Style Studio","FitLife Sydney","Harmony Wellness","Bright Minds Tutors","Strategic Edge Consulting",
+  "HomeFix Pros","Luxe Hair & Beauty","Peak Performance PT","Sydney Physio Clinic","Learn Smart Tutoring",
+  "Pacific Business Advisors","ClearHome Services","Bondi Beauty Bar","Inner West Fitness","Total Wellness Centre",
+  "HSC Champions","Insight Consulting Group","All Seasons Home Care","The Grooming Lounge","MovementLab Sydney"
+];
+
+function generateProviders() {
+  const cats = Object.keys(serviceOptions);
+  return providerNames.map((name, i) => {
+    const cat = cats[i % cats.length];
+    const suburb = sydneySuburbs[Math.floor(Math.random() * 50)];
+    const rating = (3.8 + Math.random() * 1.2).toFixed(1);
+    const reviews = Math.floor(20 + Math.random() * 280);
+    const price = servicePrices[cat] + Math.floor(Math.random() * 40) - 20;
+    const available = Math.random() > 0.25;
+    return {
+      id: i + 1, name, category: cat, suburb,
+      rating: parseFloat(rating), reviews, price: Math.max(45, price),
+      image: providerImages[i % providerImages.length],
+      services: serviceOptions[cat].slice(0, 3 + Math.floor(Math.random() * 3)),
+      available, bookings: Math.floor(100 + Math.random() * 900)
+    };
+  });
+}
+
+const allProviders = generateProviders();
+let displayedProviders = 0;
+let filteredProviders = [...allProviders];
+let activeRatingFilter = 0;
+let activePriceFilter = null;
+let activeAvailFilter = false;
+
+// ── NOTIFICATIONS ──
+const mockNotifications = [
+  {id:1,type:'success',icon:'ni-green',fa:'check-circle',title:'Booking confirmed!',body:'Your Haircut & Styling is confirmed for tomorrow at 10:00 AM.',time:'2 hours ago',unread:true},
+  {id:2,type:'info',icon:'ni-purple',fa:'bell',title:'Reminder: appointment tomorrow',body:'Don\'t forget your Yoga Class at 9:30 AM with FitLife Sydney.',time:'1 day ago',unread:true},
+  {id:3,type:'info',icon:'ni-blue',fa:'star',title:'Leave a review',body:'How was your session with Harmony Wellness? Share your experience.',time:'3 days ago',unread:true}
+];
+
+// ── STATE ──
+let selectedTime = '';
+let currentStep = 1;
+let selectedPayMethod = 'card';
+let authState = { isLoggedIn: false, user: null };
+let lastBooking = null;
+let cookieConsent = null;
+
+// ── AUTH PERSISTENCE ──
+function restoreAuthState() {
+  try {
+    const saved = sessionStorage.getItem('schedy_auth');
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed.isLoggedIn && parsed.user) {
+        loginUser(parsed.user);
+      }
+    }
+  } catch(e) {}
+}
+
+// ── BOOKING HISTORY PERSISTENCE ──
+function saveBookingHistory() {
+  try { localStorage.setItem('schedy_bookings', JSON.stringify(bookingHistory)); } catch(e) {}
+}
+
+function loadBookingHistory() {
+  try {
+    const saved = localStorage.getItem('schedy_bookings');
+    if (saved) bookingHistory = JSON.parse(saved);
+  } catch(e) {}
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  MOCK API SERVICE
+//  In production: replace with fetch('/api/...') calls
+//  Backend: Node.js + Express | DB: PostgreSQL | Auth: JWT
+// ═══════════════════════════════════════════════════════════════
+const API = {
+  baseURL: '/api/v1', // → Replace with real API URL
+
+  async delay(ms = 800) { return new Promise(r => setTimeout(r, ms)); },
+
+  // AUTH ENDPOINTS (backend: POST /api/v1/auth/login)
+  async login(email, password) {
+    await this.delay(900);
+    if (!email || !password) throw new Error('Invalid credentials');
+    const namePart = email.split('@')[0].replace(/[^a-zA-Z]/g,'');
+    return { token: 'mock-jwt-' + Math.random().toString(36).substr(2), user: { id: 1, firstName: namePart.charAt(0).toUpperCase()+namePart.slice(1), lastName: 'User', email, role:'customer' }};
+  },
+
+  async register(data) {
+    await this.delay(1200);
+    if (!data.email || !data.password) throw new Error('Required fields missing');
+    return { token: 'mock-jwt-' + Math.random().toString(36).substr(2), user: { id: Date.now(), ...data, role:'customer' }};
+  },
+
+  // BOOKINGS (backend: POST /api/v1/bookings)
+  async createBooking(bookingData) {
+    await this.delay(2000);
+    const ref = 'SCH-' + Math.floor(100000 + Math.random()*900000);
+    return { id: Date.now(), reference: ref, status:'confirmed', ...bookingData, createdAt: new Date().toISOString() };
+  },
+
+  // TIME SLOTS (backend: GET /api/v1/slots?date=&category=&suburb=)
+  async getTimeSlots(date, category) {
+    await this.delay(400);
+    const allSlots = ['9:00 AM','9:30 AM','10:00 AM','10:30 AM','11:00 AM','11:30 AM','12:00 PM','12:30 PM','1:00 PM','1:30 PM','2:00 PM','2:30 PM','3:00 PM','3:30 PM','4:00 PM','4:30 PM','5:00 PM','5:30 PM'];
+    const bookedCount = Math.floor(Math.random() * 6);
+    const bookedIndexes = new Set();
+    while(bookedIndexes.size < bookedCount) bookedIndexes.add(Math.floor(Math.random()*allSlots.length));
+    return allSlots.map((time, i) => ({ time, available: !bookedIndexes.has(i) }));
+  },
+
+  // BUSINESS APPLICATION (backend: POST /api/v1/business-applications)
+  async submitBusinessApplication(data) {
+    await this.delay(1500);
+    return { id: Date.now(), status:'pending', applicationRef:'BIZ-'+Math.floor(10000+Math.random()*90000) };
+  },
+
+  // NEWSLETTER (backend: POST /api/v1/newsletter/subscribe)
+  async subscribeToNewsletter(email) {
+    await this.delay(600);
+    return { subscribed: true, email };
+  }
+};
+
+// ═══════════════════════════════════════════════════════════════
+//  INIT
+// ═══════════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  restoreAuthState();
+  loadBookingHistory();
+  renderSuburbs(sydneySuburbs);
+  populateBookingSuburbs();
+  populateBizSuburbs();
+  populateProviderSuburbFilter();
+  setMinDate();
+  renderProviders();
+  renderNotifications();
+  initScrollAnimations();
+  checkCookieConsent();
+  setGreetingTime();
+
+  // Keyboard accessibility for service cards
+  document.querySelectorAll('.service-card[tabindex="0"]').forEach(card => {
+    card.addEventListener('keydown', e => { if(e.key==='Enter'||e.key===' ') card.click(); });
+  });
+
+  // Category change listener
+  document.getElementById('serviceCategory').addEventListener('change', function() {
+    const sel = document.getElementById('specificService');
+    sel.innerHTML = '<option value="">Select a service...</option>';
+    if (this.value && serviceOptions[this.value]) {
+      serviceOptions[this.value].forEach(s => sel.innerHTML += `<option value="${s}">${s}</option>`);
+    }
+    // Show provider selector
+    const provGrp = document.getElementById('providerSelectGroup');
+    if (this.value) {
+      provGrp.style.display = 'block';
+      const provSel = document.getElementById('providerSelect');
+      provSel.innerHTML = '<option value="">Any available provider</option>';
+      allProviders.filter(p => p.category === this.value).forEach(p => {
+        provSel.innerHTML += `<option value="${p.id}">${p.name} – ${p.suburb} (★${p.rating})</option>`;
+      });
+    } else {
+      provGrp.style.display = 'none';
+    }
+  });
+});
+
+// ═══════════════════════════════════════════════════════════════
+//  SCROLL ANIMATIONS (IntersectionObserver)
+// ═══════════════════════════════════════════════════════════════
+function initScrollAnimations() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  COOKIE CONSENT (Privacy Act 1988 / GDPR-ready)
+// ═══════════════════════════════════════════════════════════════
+function checkCookieConsent() {
+  try {
+    const consent = localStorage.getItem('schedy_cookie_consent');
+    if (!consent) {
+      setTimeout(() => document.getElementById('cookieBanner').classList.add('show'), 1500);
+    }
+  } catch(e) {
+    setTimeout(() => document.getElementById('cookieBanner').classList.add('show'), 1500);
+  }
+}
+
+function acceptCookies() {
+  cookieConsent = 'all';
+  hideCookieBanner();
+  // In production: set actual cookie, initialise analytics
+  showToast('Cookie preferences saved.', 'info');
+}
+
+function declineCookies() {
+  cookieConsent = 'essential';
+  hideCookieBanner();
+  showToast('Only essential cookies enabled.', 'info');
+}
+
+function hideCookieBanner() {
+  const banner = document.getElementById('cookieBanner');
+  banner.classList.remove('show');
+  try { localStorage.setItem('schedy_cookie_consent', cookieConsent || 'essential'); } catch(e) {}
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  NAV
+// ═══════════════════════════════════════════════════════════════
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+  document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400);
+}, { passive: true });
+
+const hamburger = document.getElementById('hamburger');
+hamburger.addEventListener('click', function() {
+  const isActive = this.classList.toggle('active');
+  document.getElementById('mobileMenu').classList.toggle('active', isActive);
+  this.setAttribute('aria-expanded', isActive);
+});
+
+function closeMobile() {
+  hamburger.classList.remove('active');
+  hamburger.setAttribute('aria-expanded', 'false');
+  document.getElementById('mobileMenu').classList.remove('active');
+}
+
+// Close dropdowns on outside click
+document.addEventListener('click', (e) => {
+  const userWrap = document.getElementById('userMenuWrap');
+  if (userWrap && !userWrap.contains(e.target)) closeUserMenu();
+  const notifWrap = document.getElementById('notifWrap');
+  if (notifWrap && !notifWrap.contains(e.target)) closeNotifDropdown();
+});
+
+// ── Escape key closes modals
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeModal();
+    closeAuth();
+    closeJoinBiz();
+    closeMyBookings();
+    closeNotifDropdown();
+    closeUserMenu();
+  }
+});
+
+// ═══════════════════════════════════════════════════════════════
+//  NOTIFICATIONS
+// ═══════════════════════════════════════════════════════════════
+function renderNotifications() {
+  const list = document.getElementById('notifList');
+  if (!list) return;
+  if (!mockNotifications.length) {
+    list.innerHTML = '<div class="notif-empty"><i class="fas fa-bell-slash" style="font-size:2rem;color:#d1d5db;display:block;margin-bottom:.5rem;"></i>No notifications</div>';
+    return;
+  }
+  list.innerHTML = mockNotifications.map(n => `
+    <div class="notif-item ${n.unread?'unread':''}" onclick="markNotifRead(${n.id})">
+      <div class="notif-icon ${n.icon}"><i class="fas fa-${n.fa}"></i></div>
+      <div class="notif-item-text"><p>${n.body}</p><span>${n.time}</span></div>
+    </div>
+  `).join('');
+  updateNotifBadge();
+}
+
+function updateNotifBadge() {
+  const unread = mockNotifications.filter(n => n.unread).length;
+  const badge = document.getElementById('notifBadge');
+  if (badge) { badge.textContent = unread; badge.style.display = unread > 0 ? 'flex' : 'none'; }
+}
+
+function markNotifRead(id) {
+  const n = mockNotifications.find(x => x.id === id);
+  if (n) { n.unread = false; renderNotifications(); }
+}
+
+function markAllRead() {
+  mockNotifications.forEach(n => n.unread = false);
+  renderNotifications();
+}
+
+function toggleNotifDropdown() {
+  document.getElementById('notifDropdown').classList.toggle('open');
+}
+
+function openNotifDropdown() {
+  document.getElementById('notifDropdown').classList.add('open');
+}
+
+function closeNotifDropdown() {
+  const d = document.getElementById('notifDropdown');
+  if (d) d.classList.remove('open');
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  SCROLL HELPERS
+// ═══════════════════════════════════════════════════════════════
+function scrollToBooking() { document.getElementById('booking').scrollIntoView({behavior:'smooth'}); }
+function scrollToSection(id) { const el = document.getElementById(id); if(el) el.scrollIntoView({behavior:'smooth'}); }
+
+function selectServiceAndScroll(service) {
+  document.getElementById('serviceCategory').value = service;
+  document.getElementById('serviceCategory').dispatchEvent(new Event('change'));
+  scrollToBooking();
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  SUBURBS
+// ═══════════════════════════════════════════════════════════════
+function renderSuburbs(list) {
+  const grid = document.getElementById('suburbsGrid');
+  grid.innerHTML = list.length
+    ? list.map(s => `<div class="suburb-tag" onclick="selectSuburbForBooking('${s}')" role="button" tabindex="0" aria-label="Select ${s}"><i class="fas fa-location-dot" aria-hidden="true"></i> ${s}</div>`).join('')
+    : '<p style="color:rgba(255,255,255,.4);font-size:.85rem;text-align:center;grid-column:1/-1;">No suburbs found.</p>';
+  document.getElementById('suburbCount').textContent = `Showing ${list.length} suburbs across Sydney`;
+}
+
+function filterSuburbs() {
+  const q = document.getElementById('suburbSearch').value.toLowerCase();
+  renderSuburbs(sydneySuburbs.filter(s => s.toLowerCase().includes(q)));
+}
+
+function selectSuburbForBooking(suburb) {
+  document.getElementById('bookingSuburb').value = suburb;
+  scrollToBooking();
+  showToast(`${suburb} selected. Now choose a service and time.`, 'info');
+}
+
+function populateBookingSuburbs() {
+  const sel = document.getElementById('bookingSuburb');
+  sydneySuburbs.forEach(s => sel.innerHTML += `<option value="${s}">${s}</option>`);
+}
+
+function populateBizSuburbs() {
+  const sel = document.getElementById('bizSuburb');
+  if (sel) sydneySuburbs.forEach(s => sel.innerHTML += `<option value="${s}">${s}</option>`);
+}
+
+function populateProviderSuburbFilter() {
+  const sel = document.getElementById('providerSuburbFilter');
+  if (sel) {
+    const popular = ['Bondi Beach','Chatswood','Parramatta','Newtown','North Sydney','Manly','Surry Hills','Sydney CBD','Mosman','Randwick'];
+    popular.forEach(s => sel.innerHTML += `<option value="${s}">${s}</option>`);
+    sel.innerHTML += '<option disabled>──────────</option>';
+    sydneySuburbs.filter(s => !popular.includes(s)).forEach(s => sel.innerHTML += `<option value="${s}">${s}</option>`);
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  PROVIDER BROWSE
+// ═══════════════════════════════════════════════════════════════
+function renderProviders() {
+  displayedProviders = 0;
+  filteredProviders = applyProviderFilters();
+  document.getElementById('psResultsCount').textContent = `${filteredProviders.length} provider${filteredProviders.length !== 1 ? 's' : ''} found`;
+  const grid = document.getElementById('providerGrid');
+  grid.innerHTML = '';
+  showNextProviders();
+}
+
+function applyProviderFilters() {
+  const query = (document.getElementById('providerSearch')?.value || '').toLowerCase();
+  const cat = document.getElementById('providerCatFilter')?.value || '';
+  const suburb = document.getElementById('providerSuburbFilter')?.value || '';
+  const sort = document.getElementById('providerSortFilter')?.value || 'rating';
+
+  let result = allProviders.filter(p => {
+    const matchQ = !query || p.name.toLowerCase().includes(query) || p.category.toLowerCase().includes(query) || p.services.some(s => s.toLowerCase().includes(query));
+    const matchCat = !cat || p.category === cat;
+    const matchSuburb = !suburb || p.suburb === suburb;
+    const matchRating = p.rating >= activeRatingFilter;
+    const matchPrice = activePriceFilter === null || p.price < activePriceFilter;
+    const matchAvail = !activeAvailFilter || p.available;
+    return matchQ && matchCat && matchSuburb && matchRating && matchPrice && matchAvail;
+  });
+
+  result.sort((a,b) => {
+    if (sort === 'rating') return b.rating - a.rating;
+    if (sort === 'price-low') return a.price - b.price;
+    if (sort === 'price-high') return b.price - a.price;
+    if (sort === 'bookings') return b.bookings - a.bookings;
+    return 0;
+  });
+  return result;
+}
+
+function showNextProviders() {
+  const perPage = 6;
+  const grid = document.getElementById('providerGrid');
+  const slice = filteredProviders.slice(displayedProviders, displayedProviders + perPage);
+  slice.forEach(p => grid.innerHTML += buildProviderCard(p));
+  displayedProviders += slice.length;
+  document.getElementById('loadMoreWrap').style.display = displayedProviders >= filteredProviders.length ? 'none' : 'block';
+  if (!filteredProviders.length) {
+    grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:var(--text-light);padding:3rem 0;"><i class="fas fa-search" style="font-size:2rem;color:#d1d5db;display:block;margin-bottom:.75rem;"></i>No providers found. Try adjusting your filters.</p>';
+  }
+}
+
+function buildProviderCard(p) {
+  const stars = buildStars(p.rating);
+  return `
+  <div class="provider-card" onclick="bookProvider(${p.id})" tabindex="0" role="button" aria-label="Book with ${p.name}">
+    <div class="pc-img">
+      <img src="${p.image}" alt="${p.name}" loading="lazy" width="600" height="400">
+      <span class="pc-cat-badge">${p.category}</span>
+      <span class="pc-avail ${p.available?'avail-yes':'avail-no'}">${p.available?'● Available':'● Fully Booked'}</span>
+    </div>
+    <div class="pc-body">
+      <div class="pc-top">
+        <span class="pc-name">${p.name}</span>
+        <span class="pc-price">$${p.price}<span>/session</span></span>
+      </div>
+      <div class="pc-suburb"><i class="fas fa-location-dot"></i>${p.suburb}, Sydney</div>
+      <div class="pc-rating">
+        <span class="pc-stars">${stars}</span>
+        <span class="pc-rating-num">${p.rating}</span>
+        <span class="pc-rating-count">(${p.reviews} reviews)</span>
+      </div>
+      <div class="pc-services">${p.services.map(s=>`<span class="pc-service-tag">${s}</span>`).join('')}</div>
+      <button class="pc-btn" onclick="event.stopPropagation();bookProvider(${p.id})" ${!p.available?'disabled':''}>
+        ${p.available ? '<i class="fas fa-calendar-plus" style="margin-right:.3rem;"></i>Book Now' : 'Join Waitlist'}
+      </button>
+    </div>
+  </div>`;
+}
+
+function buildStars(rating) {
+  let html = '';
+  for(let i=1;i<=5;i++) {
+    if(i <= Math.floor(rating)) html += '<i class="fas fa-star"></i>';
+    else if(i - rating < 1 && i - rating > 0) html += '<i class="fas fa-star-half-stroke"></i>';
+    else html += '<i class="far fa-star"></i>';
+  }
+  return html;
+}
+
+function filterProviders() { renderProviders(); }
+function loadMoreProviders() { showNextProviders(); }
+
+function setRatingFilter(val, el) {
+  activeRatingFilter = val;
+  document.querySelectorAll('#filterChips .filter-chip').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  activeAvailFilter = false;
+  activePriceFilter = null;
+  renderProviders();
+}
+
+function setPriceFilter(val, el) {
+  activePriceFilter = val;
+  document.querySelectorAll('#filterChips .filter-chip').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  activeRatingFilter = 0;
+  activeAvailFilter = false;
+  renderProviders();
+}
+
+function setAvailFilter(el) {
+  activeAvailFilter = !activeAvailFilter;
+  document.querySelectorAll('#filterChips .filter-chip').forEach(c => c.classList.remove('active'));
+  if (activeAvailFilter) { el.classList.add('active'); activeRatingFilter = 0; activePriceFilter = null; }
+  renderProviders();
+}
+
+function bookProvider(id) {
+  const p = allProviders.find(x => x.id === id);
+  if (!p) return;
+  if (!p.available) { showToast('This provider is fully booked. Joining waitlist…', 'info'); return; }
+  document.getElementById('serviceCategory').value = p.category;
+  document.getElementById('serviceCategory').dispatchEvent(new Event('change'));
+  document.getElementById('bookingSuburb').value = p.suburb;
+  setTimeout(() => {
+    const provSel = document.getElementById('providerSelect');
+    if (provSel) provSel.value = String(p.id);
+  }, 100);
+  scrollToBooking();
+  showToast(`Booking with ${p.name} – complete the form below.`, 'success');
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  DATE & TIME SLOTS
+// ═══════════════════════════════════════════════════════════════
+function setMinDate() {
+  const d = new Date();
+  d.setDate(d.getDate() + 1);
+  const iso = d.toISOString().split('T')[0];
+  const dateInput = document.getElementById('bookingDate');
+  dateInput.min = iso;
+  dateInput.value = iso;
+  refreshTimeSlots();
+}
+
+async function refreshTimeSlots() {
+  const date = document.getElementById('bookingDate').value;
+  const cat = document.getElementById('serviceCategory').value;
+  const container = document.getElementById('timeSlots');
+  container.innerHTML = '<p style="font-size:.82rem;color:var(--text-light);"><i class="fas fa-circle-notch fa-spin" style="margin-right:.4rem;"></i>Loading available slots…</p>';
+
+  try {
+    const slots = await API.getTimeSlots(date, cat);
+    const available = slots.filter(s => s.available).length;
+    document.getElementById('availCount').textContent = `${available} slots available`;
+    document.getElementById('availLabel').textContent = available > 12 ? 'High' : available > 5 ? 'Medium' : 'Low';
+
+    container.innerHTML = slots.map(s => `
+      <div class="time-slot ${!s.available?'booked':''}" 
+        ${s.available ? `onclick="selectTime(this)"` : ''}
+        role="${s.available?'button':'presentation'}"
+        aria-label="${s.time}${!s.available?' – not available':''}"
+        ${!s.available?'aria-disabled="true"':'tabindex="0"'}>
+        ${s.time}
+      </div>
+    `).join('');
+
+    selectedTime = '';
+  } catch(e) {
+    container.innerHTML = '<p style="color:var(--error);font-size:.82rem;">Failed to load time slots. Please try again.</p>';
+  }
+}
+
+function selectTime(el) {
+  document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+  el.classList.add('selected');
+  selectedTime = el.textContent.trim();
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  FORM VALIDATION HELPERS
+// ═══════════════════════════════════════════════════════════════
+function validateEmail(input) {
+  const rx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  input.classList.toggle('input-error', input.value && !rx.test(input.value));
+  input.classList.toggle('input-success', rx.test(input.value));
+}
+
+function formatPhone(input) {
+  let v = input.value.replace(/\D/g, '').slice(0, 10);
+  if (v.length > 4 && v.length <= 7) v = v.slice(0,4) + ' ' + v.slice(4);
+  else if (v.length > 7) v = v.slice(0,4) + ' ' + v.slice(4,7) + ' ' + v.slice(7);
+  input.value = v;
+}
+
+function checkPasswordStrength(input) {
+  const v = input.value;
+  let strength = 0;
+  if (v.length >= 8) strength++;
+  if (/[A-Z]/.test(v)) strength++;
+  if (/[0-9]/.test(v)) strength++;
+  if (/[^A-Za-z0-9]/.test(v)) strength++;
+  const bar = document.getElementById('pwStrengthBar');
+  if (!bar) return;
+  const widths = ['0%','25%','50%','75%','100%'];
+  const colors = ['#e5e7eb','#ef4444','#f59e0b','#3b82f6','#22c55e'];
+  bar.style.width = widths[strength];
+  bar.style.background = colors[strength];
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  BOOKING STEPS
+// ═══════════════════════════════════════════════════════════════
+function updateProgress() {
+  for (let i=1; i<=5; i++) document.getElementById('prog'+i).classList.toggle('active', i<=currentStep);
+}
+
+function showStep(n) {
+  document.querySelectorAll('.form-step').forEach(s => s.classList.remove('active'));
+  document.getElementById('step'+n).classList.add('active');
+  currentStep = n;
+  updateProgress();
+  document.getElementById('booking').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+function nextStep(from) {
+  if (from===1) {
+    if (!document.getElementById('serviceCategory').value) return showModal('Please select a service category.');
+    if (!document.getElementById('specificService').value) return showModal('Please select a specific service.');
+    if (!document.getElementById('bookingSuburb').value) return showModal('Please select your preferred suburb.');
+  }
+  if (from===2) {
+    if (!document.getElementById('bookingDate').value) return showModal('Please select a preferred date.');
+    if (!selectedTime) return showModal('Please select an available time slot.');
+  }
+  if (from===3) {
+    const fn = document.getElementById('firstName').value.trim();
+    const em = document.getElementById('email').value.trim();
+    const ph = document.getElementById('phone').value.trim();
+    if (!fn) return showModal('Please enter your first name.');
+    if (!em) return showModal('Please enter your email address.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return showModal('Please enter a valid email address.');
+    if (!ph) return showModal('Please enter your phone number.');
+  }
+  if (from===3) populatePaymentSummary();
+  showStep(from+1);
+}
+
+function prevStep(from) { showStep(from-1); }
+
+// ═══════════════════════════════════════════════════════════════
+//  PAYMENT
+// ═══════════════════════════════════════════════════════════════
+function populatePaymentSummary() {
+  const cat = document.getElementById('serviceCategory').value;
+  const svc = document.getElementById('specificService').value;
+  const suburb = document.getElementById('bookingSuburb').value;
+  const date = formatDate(document.getElementById('bookingDate').value);
+  const price = servicePrices[cat] || 75;
+  document.getElementById('payService').textContent = svc || cat;
+  document.getElementById('payDetails').textContent = `${suburb} · ${date} · ${selectedTime}`;
+  document.getElementById('payPrice').textContent = `$${price}.00`;
+}
+
+function selectPayMethod(method) {
+  selectedPayMethod = method;
+  document.querySelectorAll('.pm-opt').forEach(el => { el.classList.remove('selected'); el.setAttribute('aria-checked','false'); });
+  document.getElementById('pm-'+method).classList.add('selected');
+  document.getElementById('pm-'+method).setAttribute('aria-checked','true');
+
+  ['cardFormFields','cardVisual'].forEach(id => { document.getElementById(id)?.classList?.remove('visible'); });
+  const cv = document.getElementById('cardVisual');
+  if (cv) cv.style.display = 'none';
+  document.getElementById('payidInfo').classList.remove('visible');
+  document.getElementById('cashInfo').classList.remove('visible');
+
+  const payBtn = document.getElementById('payBtn');
+  if (method === 'card') {
+    document.getElementById('cardFormFields').classList.add('visible');
+    if (cv) cv.style.display = 'block';
+    payBtn.innerHTML = '<i class="fas fa-lock" style="margin-right:.4rem;font-size:.82rem;"></i> Pay Securely';
+  } else if (method === 'payid') {
+    document.getElementById('payidInfo').classList.add('visible');
+    payBtn.innerHTML = '<i class="fas fa-mobile-screen-button" style="margin-right:.4rem;font-size:.82rem;"></i> Confirm with PayID';
+  } else if (method === 'cash') {
+    document.getElementById('cashInfo').classList.add('visible');
+    payBtn.innerHTML = '<i class="fas fa-calendar-check" style="margin-right:.4rem;font-size:.82rem;"></i> Confirm Booking';
+  }
+}
+
+function formatCardNum(input) {
+  let v = input.value.replace(/\D/g,'').slice(0,16);
+  input.value = v.replace(/(.{4})/g,'$1 ').trim();
+  const disp = v.padEnd(16,'•').replace(/(.{4})/g,'$1 ').trim();
+  document.getElementById('cardNumDisp').textContent = disp;
+  const brand = document.getElementById('cardBrandIcon');
+  if (v.startsWith('4')) brand.innerHTML = '<i class="fab fa-cc-visa"></i>';
+  else if (/^5[1-5]/.test(v)||/^2[2-7]/.test(v)) brand.innerHTML = '<i class="fab fa-cc-mastercard"></i>';
+  else if (v.startsWith('34')||v.startsWith('37')) brand.innerHTML = '<i class="fab fa-cc-amex"></i>';
+  else brand.innerHTML = '<i class="fas fa-credit-card"></i>';
+}
+
+function formatExpiry(input) {
+  let v = input.value.replace(/\D/g,'').slice(0,4);
+  if (v.length >= 3) v = v.slice(0,2)+'/'+v.slice(2);
+  input.value = v;
+  document.getElementById('cardExpDisp').textContent = v || 'MM/YY';
+}
+
+function updateCardDisplay() {
+  document.getElementById('cardNameDisp').textContent = (document.getElementById('cardHolder').value.toUpperCase() || 'FULL NAME');
+}
+
+async function submitPayment() {
+  if (selectedPayMethod === 'card') {
+    const cardNum = document.getElementById('cardNumber').value.replace(/\s/g,'');
+    const holder = document.getElementById('cardHolder').value.trim();
+    const expiry = document.getElementById('cardExpiry').value.trim();
+    const cvv = document.getElementById('cardCVV').value.trim();
+    if (cardNum.length < 16) return showModal('Please enter a valid 16-digit card number.');
+    if (!holder) return showModal('Please enter the cardholder name.');
+    if (expiry.length < 5) return showModal('Please enter a valid expiry date (MM/YY).');
+    if (cvv.length < 3) return showModal('Please enter the CVV code.');
+    const [mm,yy] = expiry.split('/').map(Number);
+    const now = new Date(); const cy=now.getFullYear()%100; const cm=now.getMonth()+1;
+    if (mm<1||mm>12) return showModal('Invalid expiry month.');
+    if (yy<cy||(yy===cy&&mm<cm)) return showModal('Your card appears to be expired. Please use a valid card.');
+  }
+
+  // Animate processing steps
+  const anim = document.getElementById('processingAnim');
+  anim.classList.add('visible');
+
+  const steps = [1,2,3,4];
+  const delays = [0, 700, 1400, 1900];
+  steps.forEach((s,i) => {
+    setTimeout(() => {
+      const el = document.getElementById('proc'+s);
+      if (!el) return;
+      el.classList.remove('active-step');
+      el.classList.add('done');
+      el.querySelector('i').className = 'fas fa-check-circle';
+      if (s < 4) {
+        const next = document.getElementById('proc'+(s+1));
+        if (next) { next.classList.add('active-step'); next.querySelector('i').className = 'fas fa-circle-notch fa-spin'; }
+      }
+    }, delays[i]);
+  });
+
+  try {
+    // In production: call API.createBooking({ ...bookingData })
+    await new Promise(r => setTimeout(r, 2400));
+    anim.classList.remove('visible');
+    buildSummary();
+    showStep(5);
+  } catch(e) {
+    anim.classList.remove('visible');
+    showModal('Payment processing failed. Please try again or contact support@schedy.com.au');
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  BOOKING SUMMARY & CONFIRMATION
+// ═══════════════════════════════════════════════════════════════
+function buildSummary() {
+  const cat = document.getElementById('serviceCategory').value;
+  const price = servicePrices[cat] || 75;
+  const pmLabels = {card:'Credit/Debit Card',payid:'PayID',cash:'Pay on Arrival'};
+  const ref = 'SCH-' + Math.floor(100000+Math.random()*900000);
+  const data = {
+    'Booking Ref': ref,
+    'Service': cat,
+    'Specific Service': document.getElementById('specificService').value,
+    'Location': document.getElementById('bookingSuburb').value+', Sydney',
+    'Date': formatDate(document.getElementById('bookingDate').value),
+    'Time': selectedTime,
+    'Name': document.getElementById('firstName').value+' '+document.getElementById('lastName').value,
+    'Email': document.getElementById('email').value,
+    'Phone': document.getElementById('phone').value,
+    'Payment': pmLabels[selectedPayMethod] || '–',
+    'Amount': `$${price}.00`
+  };
+  const notes = document.getElementById('notes').value.trim();
+  if (notes) data['Notes'] = notes;
+  const html = Object.entries(data).map(([k,v]) =>
+    `<div class="summary-row"><span class="summary-label">${k}</span><span class="summary-value">${v||'–'}</span></div>`
+  ).join('');
+  document.getElementById('bookingSummary').innerHTML = html;
+  document.getElementById('confirmSummary').innerHTML = html;
+  document.getElementById('bookingRefNum').textContent = ref;
+  lastBooking = data;
+  // Add to user's mock booking history
+  if (authState.isLoggedIn) addToBookingHistory(data);
+}
+
+function formatDate(dateStr) {
+  if (!dateStr) return '–';
+  const d = new Date(dateStr+'T00:00:00');
+  return d.toLocaleDateString('en-AU', {weekday:'long',year:'numeric',month:'long',day:'numeric'});
+}
+
+function confirmBooking() {
+  document.getElementById('reviewBox').style.display = 'none';
+  document.getElementById('confirmBox').style.display = 'block';
+  showToast('🎉 Booking confirmed! Check your email for details.', 'success');
+}
+
+function addToCalendar() {
+  if (!lastBooking) return;
+
+  var title = encodeURIComponent('Schedy: ' + (lastBooking['Specific Service'] || 'Appointment'));
+  var location = encodeURIComponent(lastBooking['Location'] || 'Sydney');
+  var details = encodeURIComponent(
+    'Booking Ref: ' + lastBooking['Booking Ref'] + '\n' +
+    'Service: ' + lastBooking['Specific Service'] + '\n' +
+    'Amount: ' + lastBooking['Amount'] + '\n\n' +
+    'Manage your booking at https://schedy.com.au'
+  );
+
+  // Parse the date
+  var dateStr = document.getElementById('bookingDate').value; // YYYY-MM-DD
+  var timeStr = selectedTime; // e.g. "10:00 AM"
+
+  // Convert time to 24h format
+  var timeParts = timeStr.match(/(\d{1,2}):(\d{2})\s?(AM|PM)/i);
+  if (!timeParts) {
+    showToast('Could not parse appointment time.', 'error');
+    return;
+  }
+
+  var hours = parseInt(timeParts[1]);
+  var minutes = timeParts[2];
+  var ampm = timeParts[3].toUpperCase();
+  if (ampm === 'PM' && hours !== 12) hours += 12;
+  if (ampm === 'AM' && hours === 12) hours = 0;
+
+  var startDate = dateStr.replace(/-/g, '') + 'T' +
+    String(hours).padStart(2, '0') + minutes + '00';
+  var endHours = hours + 1;
+  var endDate = dateStr.replace(/-/g, '') + 'T' +
+    String(endHours).padStart(2, '0') + minutes + '00';
+
+  var googleUrl = 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
+    '&text=' + title +
+    '&dates=' + startDate + '/' + endDate +
+    '&details=' + details +
+    '&location=' + location +
+    '&ctz=Australia/Sydney';
+
+  window.open(googleUrl, '_blank');
+  showToast('Opening Google Calendar…', 'info');
+}
+
+function resetBooking() {
+  ['serviceCategory','specificService','bookingSuburb','firstName','lastName','email','phone','notes','cardNumber','cardHolder','cardExpiry','cardCVV']
+    .forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
+  document.getElementById('specificService').innerHTML = '<option value="">Choose category first...</option>';
+  document.getElementById('providerSelectGroup').style.display = 'none';
+  document.getElementById('cardNumDisp').textContent = '•••• •••• •••• ••••';
+  document.getElementById('cardNameDisp').textContent = 'FULL NAME';
+  document.getElementById('cardExpDisp').textContent = 'MM/YY';
+  selectedTime = '';
+  selectedPayMethod = 'card';
+  document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+  document.getElementById('reviewBox').style.display = 'block';
+  document.getElementById('confirmBox').style.display = 'none';
+  selectPayMethod('card');
+  setMinDate();
+
+  // Reset processing animation steps
+  ['proc1','proc2','proc3','proc4'].forEach(function(id, i) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.classList.remove('done', 'active-step');
+    if (i === 0) {
+      el.classList.add('done');
+      el.querySelector('i').className = 'fas fa-check-circle';
+    } else if (i === 1) {
+      el.classList.add('active-step');
+      el.querySelector('i').className = 'fas fa-circle-notch fa-spin';
+    } else {
+      el.querySelector('i').className = 'fas fa-circle';
+    }
+  });
+
+  showStep(1);
+  scrollToBooking();
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  FAQ
+// ═══════════════════════════════════════════════════════════════
+function toggleFAQ(btn) {
+  const item = btn.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.faq-question').setAttribute('aria-expanded','false');
+  });
+  if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  ALERT MODAL
+// ═══════════════════════════════════════════════════════════════
+function showModal(msg) {
+  document.getElementById('modalContent').innerHTML = `
+    <div style="font-size:2.5rem;color:var(--lavender-purple);margin-bottom:1rem;"><i class="fas fa-circle-exclamation"></i></div>
+    <p style="font-size:1rem;color:var(--text-dark);font-weight:500;">${msg}</p>`;
+  document.getElementById('modalOverlay').classList.add('active');
+}
+
+function closeModal() { document.getElementById('modalOverlay').classList.remove('active'); }
+
+document.getElementById('modalOverlay').addEventListener('click', function(e) { if(e.target===this) closeModal(); });
+
+// ═══════════════════════════════════════════════════════════════
+//  AUTH
+// ═══════════════════════════════════════════════════════════════
+function openAuth(tab) {
+  document.getElementById('authOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+  switchAuthTab(tab || 'login');
+}
+
+function closeAuth() {
+  document.getElementById('authOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('authOverlay').addEventListener('click', function(e) { if(e.target===this) closeAuth(); });
+
+function switchAuthTab(tab) {
+  ['login','signup'].forEach(t => {
+    document.getElementById(t+'Tab').classList.toggle('active', t===tab);
+    document.getElementById(t+'Tab').setAttribute('aria-selected', t===tab);
+    document.getElementById(t+'Form').classList.toggle('active', t===tab);
+  });
+}
+
+async function submitLogin() {
+  const email = document.getElementById('loginEmail').value.trim();
+  const pass = document.getElementById('loginPassword').value;
+  if (!email) return showModal('Please enter your email address.');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showModal('Please enter a valid email address.');
+  if (pass.length < 6) return showModal('Password must be at least 6 characters.');
+
+  const btn = document.getElementById('loginSubmitBtn');
+  btn.classList.add('loading');
+  btn.textContent = 'Signing in…';
+
+  try {
+    const result = await API.login(email, pass);
+    loginUser(result.user);
+    closeAuth();
+    showToast(`Welcome back, ${result.user.firstName}! 👋`, 'success');
+  } catch(e) {
+    showModal('Login failed. Please check your credentials and try again.');
+  } finally {
+    btn.classList.remove('loading');
+    btn.textContent = 'Log In to Schedy';
+  }
+}
+
+async function submitSignup() {
+  const first = document.getElementById('signupFirst').value.trim();
+  const last = document.getElementById('signupLast').value.trim();
+  const email = document.getElementById('signupEmail').value.trim();
+  const pass = document.getElementById('signupPassword').value;
+  const confirm = document.getElementById('signupConfirm').value;
+  const terms = document.getElementById('signupTerms').checked;
+
+  if (!first) return showModal('Please enter your first name.');
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showModal('Please enter a valid email address.');
+  if (pass.length < 8) return showModal('Password must be at least 8 characters.');
+  if (pass !== confirm) return showModal('Passwords do not match. Please try again.');
+  if (!terms) return showModal('Please agree to the Terms of Service to continue.');
+
+  const btn = document.getElementById('signupSubmitBtn');
+  btn.classList.add('loading');
+  btn.textContent = 'Creating account…';
+
+  try {
+    const result = await API.register({ firstName:first, lastName:last, email, password:pass });
+    loginUser(result.user);
+    closeAuth();
+    showToast(`Welcome to Schedy, ${first}! 🎉 Check your email to verify your account.`, 'success');
+  } catch(e) {
+    showModal('Registration failed. Please try again.');
+  } finally {
+    btn.classList.remove('loading');
+    btn.textContent = 'Create My Account';
+  }
+}
+
+async function socialLogin(provider) {
+  // In production: redirect to OAuth provider (Google/Apple)
+  const fakeUser = { id: Date.now(), firstName:'Alex', lastName:'Smith', email:`alex@${provider.toLowerCase()}.com`, role:'customer' };
+  await API.delay(600);
+  loginUser(fakeUser);
+  closeAuth();
+  showToast(`Signed in with ${provider}. Welcome, Alex!`, 'success');
+}
+
+function forgotPassword() {
+  const email = document.getElementById('loginEmail').value.trim();
+  if (!email) return showModal('Please enter your email address first, then click Forgot Password.');
+  // In production: call POST /api/v1/auth/forgot-password
+  showModal(`✉️ A password reset link has been sent to <strong>${email}</strong>. Please check your inbox and spam folder.`);
+}
+
+function loginUser(user) {
+  authState = { isLoggedIn: true, user };
+  try {
+    sessionStorage.setItem('schedy_auth', JSON.stringify(authState));
+  } catch(e) {}
+  updateNavForAuth();
+  // Pre-fill booking form
+  if (user.firstName) document.getElementById('firstName').value = user.firstName;
+  if (user.lastName) document.getElementById('lastName').value = user.lastName;
+  if (user.email) document.getElementById('email').value = user.email;
+  document.getElementById('dashboardBanner').classList.add('visible');
+  setGreetingTime();
+}
+
+function updateNavForAuth() {
+  const btns = document.getElementById('navAuthBtns');
+  const menu = document.getElementById('userMenuWrap');
+  const notif = document.getElementById('notifWrap');
+  if (authState.isLoggedIn) {
+    btns.style.display = 'none';
+    menu.style.display = 'flex';
+    if (notif) notif.style.display = 'flex';
+    const initials = ((authState.user.firstName||'')[0]+(authState.user.lastName||'')[0]||'?').toUpperCase();
+    document.getElementById('userAvatarBtn').textContent = initials;
+    document.getElementById('udropName').textContent = `${authState.user.firstName} ${authState.user.lastName}`.trim();
+    document.getElementById('udropEmail').textContent = authState.user.email;
+    const nb = document.getElementById('dbGreetingName');
+    if (nb) nb.textContent = `Good ${getTimeOfDay()}, ${authState.user.firstName}!`;
+    document.getElementById('adminBar').style.display = authState.user.role === 'admin' ? 'block' : 'none';
+    updateNotifBadge();
+  } else {
+    btns.style.display = 'flex';
+    menu.style.display = 'none';
+    if (notif) notif.style.display = 'none';
+    document.getElementById('dashboardBanner').classList.remove('visible');
+  }
+}
+
+function setGreetingTime() {
+  const el = document.getElementById('dbGreetingTime');
+  if (el) el.textContent = `Today is ${new Date().toLocaleDateString('en-AU', {weekday:'long',day:'numeric',month:'long'})}`;
+}
+
+function getTimeOfDay() {
+  const h = new Date().getHours();
+  if (h < 12) return 'morning';
+  if (h < 17) return 'afternoon';
+  return 'evening';
+}
+
+function toggleUserMenu() {
+  const dd = document.getElementById('userDropdown');
+  const isOpen = dd.classList.toggle('open');
+  document.getElementById('userAvatarBtn').setAttribute('aria-expanded', isOpen);
+}
+
+function closeUserMenu() {
+  const dd = document.getElementById('userDropdown');
+  if (dd) { dd.classList.remove('open'); }
+  const btn = document.getElementById('userAvatarBtn');
+  if (btn) btn.setAttribute('aria-expanded','false');
+}
+
+function logOut() {
+  authState = { isLoggedIn: false, user: null };
+  try { sessionStorage.removeItem('schedy_auth'); } catch(e) {}
+  updateNavForAuth();
+  closeUserMenu();
+  ['firstName','lastName','email'].forEach(id => { const el = document.getElementById(id); if(el) el.value = ''; });
+  showToast('You have been securely logged out.', 'info');
+}
+function openProfile() {
+  showModal(`<div style="text-align:center;padding:.5rem 0;">
+    <div style="width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,var(--lavender-purple),var(--mauve-magic));display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.75rem;color:#fff;font-weight:700;">${((authState.user?.firstName||'')[0]+(authState.user?.lastName||'')[0]||'?').toUpperCase()}</div>
+    <strong style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--dark-amethyst);">${authState.user?.firstName} ${authState.user?.lastName}</strong>
+    <p style="color:var(--text-light);font-size:.85rem;margin-top:.25rem;">${authState.user?.email}</p>
+    <p style="margin-top:1rem;color:var(--text-light);font-size:.85rem;">Full profile management coming soon. You'll be able to update your details, preferences, and notification settings here.</p>
+  </div>`);
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  MY BOOKINGS
+// ═══════════════════════════════════════════════════════════════
+let bookingHistory = {
+  upcoming: [],
+  past: [
+    {service:'Haircut & Styling', provider:'The Style Studio', suburb:'Bondi Beach', date:'Saturday, 15 March 2026', time:'10:00 AM', status:'completed', amount:'$65'},
+    {service:'Remedial Massage', provider:'Harmony Wellness', suburb:'Chatswood', date:'Monday, 3 March 2026', time:'2:00 PM', status:'completed', amount:'$95'}
+  ],
+  cancelled: []
+};
+let activeBookingTab = 'upcoming';
+
+function addToBookingHistory(bookingData) {
+  bookingHistory.upcoming.push({
+    service: bookingData['Specific Service'],
+    provider: 'Selected Provider',
+    suburb: bookingData['Location'],
+    date: bookingData['Date'],
+    time: bookingData['Time'],
+    status: 'confirmed',
+    amount: bookingData['Amount'],
+    ref: bookingData['Booking Ref']
+  });
+}
+
+function openMyBookings() {
+  document.getElementById('mybookingsOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+  renderBookingTab(activeBookingTab);
+}
+
+function closeMyBookings() {
+  document.getElementById('mybookingsOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('mybookingsOverlay').addEventListener('click', function(e) { if(e.target===this) closeMyBookings(); });
+
+function switchBookingTab(tab, btn) {
+  activeBookingTab = tab;
+  document.querySelectorAll('.mb-tab').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+  if(btn) { btn.classList.add('active'); btn.setAttribute('aria-selected','true'); }
+  renderBookingTab(tab);
+}
+
+function renderBookingTab(tab) {
+  const content = document.getElementById('mbContent');
+  const bookings = bookingHistory[tab] || [];
+  if (!bookings.length) {
+    const msgs = {upcoming:'No upcoming bookings. Book your next appointment!', past:'No past bookings yet.', cancelled:'No cancelled bookings.'};
+    content.innerHTML = `<div class="mb-empty"><i class="fas fa-calendar-xmark"></i>${msgs[tab]}</div>`;
+    return;
+  }
+  content.innerHTML = bookings.map(b => `
+    <div class="booking-card-mini">
+      <div class="bcm-top">
+        <span class="bcm-service">${b.service || '–'}</span>
+        <span class="bcm-status status-${b.status}">${b.status?.charAt(0).toUpperCase()+b.status?.slice(1)}</span>
+      </div>
+      <div class="bcm-details">
+        <span class="bcm-detail"><i class="fas fa-store"></i>${b.provider||'–'}</span>
+        <span class="bcm-detail"><i class="fas fa-location-dot"></i>${b.suburb||'–'}</span>
+        <span class="bcm-detail"><i class="fas fa-calendar"></i>${b.date||'–'}</span>
+        <span class="bcm-detail"><i class="fas fa-clock"></i>${b.time||'–'}</span>
+        <span class="bcm-detail"><i class="fas fa-dollar-sign"></i>${b.amount||'–'}</span>
+      </div>
+      ${tab==='upcoming' ? `<div class="bcm-actions">
+        <button class="bcm-btn bcm-btn-reschedule" onclick="rescheduleBooking()"><i class="fas fa-clock-rotate-left" style="margin-right:.3rem;"></i>Reschedule</button>
+        <button class="bcm-btn bcm-btn-cancel" onclick="cancelBooking()"><i class="fas fa-times" style="margin-right:.3rem;"></i>Cancel</button>
+      </div>` : ''}
+      ${tab==='past' ? `<div class="bcm-actions">
+        <button class="bcm-btn bcm-btn-review" onclick="showModal('Review feature coming soon! You\'ll be able to rate your provider and leave feedback.')"><i class="fas fa-star" style="margin-right:.3rem;"></i>Leave Review</button>
+        <button class="bcm-btn bcm-btn-reschedule" onclick="selectServiceAndScroll('${b.service?.split(' ')[0] || ''}')"><i class="fas fa-redo" style="margin-right:.3rem;"></i>Book Again</button>
+      </div>` : ''}
+    </div>
+  `).join('');
+}
+
+function rescheduleBooking() {
+  closeMyBookings();
+  showModal('Rescheduling will navigate you to the booking form. Changes must be made at least 24 hours before your appointment.');
+}
+
+function cancelBooking() {
+  showModal('<strong>Cancel Appointment?</strong><br><br><span style="font-size:.9rem;color:var(--text-light);">Cancellations made at least 24 hours in advance are fully refunded. Cancellations within 24 hours may be subject to a cancellation fee per the provider\'s policy.</span>');
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  JOIN BUSINESS
+// ═══════════════════════════════════════════════════════════════
+function openJoinBiz() {
+  document.getElementById('joinOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeJoinBiz() {
+  document.getElementById('joinOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+  setTimeout(() => {
+    document.getElementById('joinSuccess').classList.remove('show');
+    document.getElementById('joinForm').classList.remove('hidden');
+  }, 300);
+}
+
+document.getElementById('joinOverlay').addEventListener('click', function(e) { if(e.target===this) closeJoinBiz(); });
+
+async function submitJoinBiz() {
+  const bizName = document.getElementById('bizName').value.trim();
+  const bizCat = document.getElementById('bizCategory').value;
+  const bizOwner = document.getElementById('bizOwner').value.trim();
+  const bizSuburb = document.getElementById('bizSuburb').value;
+  const bizEmail = document.getElementById('bizEmail').value.trim();
+  const bizPhone = document.getElementById('bizPhone').value.trim();
+  const terms = document.getElementById('joinTerms').checked;
+
+  if (!bizName) return showModal('Please enter your business name.');
+  if (!bizCat) return showModal('Please select a service category.');
+  if (!bizOwner) return showModal('Please enter the owner\'s name.');
+  if (!bizSuburb) return showModal('Please select your suburb.');
+  if (!bizEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(bizEmail)) return showModal('Please enter a valid email address.');
+  if (!bizPhone) return showModal('Please enter your phone number.');
+  if (!terms) return showModal('Please agree to the Provider Terms to continue.');
+
+  const btn = document.querySelector('.join-submit');
+  btn.textContent = 'Submitting application…';
+  btn.disabled = true;
+
+  try {
+    await API.submitBusinessApplication({ bizName, bizCat, bizOwner, bizSuburb, bizEmail, bizPhone });
+    document.getElementById('joinForm').classList.add('hidden');
+    document.getElementById('joinSuccess').classList.add('show');
+  } catch(e) {
+    showModal('Submission failed. Please try again or email partners@schedy.com.au');
+  } finally {
+    btn.textContent = 'List My Business on Schedy';
+    btn.disabled = false;
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  ADMIN / PROVIDER PORTAL (placeholder)
+// ═══════════════════════════════════════════════════════════════
+function openAdminPanel() {
+  showModal(`<div style="text-align:left;">
+    <div style="font-size:2rem;margin-bottom:1rem;">🛠️</div>
+    <strong style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--dark-amethyst);">Admin Dashboard</strong>
+    <p style="color:var(--text-light);font-size:.85rem;margin-top:.75rem;line-height:1.6;">
+      The admin panel is a separate protected route (e.g. <code style="background:var(--light-bg);padding:.1rem .3rem;border-radius:4px;">/admin</code>).<br><br>
+      <strong>Backend required:</strong> Role-based JWT authentication, PostgreSQL database with booking/user/application tables, REST endpoints for CRUD operations.<br><br>
+      Features: approve providers, manage bookings, analytics dashboard, refund processing, user management.
+    </p>
+  </div>`);
+}
+
+function openProviderPortal() {
+  showModal(`<div style="text-align:left;">
+    <div style="font-size:2rem;margin-bottom:1rem;">📊</div>
+    <strong style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--dark-amethyst);">Provider Dashboard</strong>
+    <p style="color:var(--text-light);font-size:.85rem;margin-top:.75rem;line-height:1.6;">
+      The provider portal is a separate protected route (e.g. <code style="background:var(--light-bg);padding:.1rem .3rem;border-radius:4px;">/provider/dashboard</code>).<br><br>
+      <strong>Backend required:</strong> Provider-role JWT, availability calendar (time slots table), booking management, Stripe Connect payouts, SMS reminders (Twilio), analytics queries.<br><br>
+      Features: manage availability, view bookings, mark no-shows, view earnings, update profile & services.
+    </p>
+  </div>`);
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  NEWSLETTER
+// ═══════════════════════════════════════════════════════════════
+async function subscribeNewsletter(e) {
+  e.preventDefault();
+  const email = document.getElementById('nlEmail').value.trim();
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showModal('Please enter a valid email address.'); return; }
+  try {
+    await API.subscribeToNewsletter(email);
+    document.getElementById('nlEmail').value = '';
+    showToast('📧 Subscribed! Welcome to the Schedy community.', 'success');
+  } catch(e) {
+    showModal('Subscription failed. Please try again.');
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  TOAST NOTIFICATION SYSTEM
+// ═══════════════════════════════════════════════════════════════
+function showToast(msg, type = 'info') {
+  const container = document.getElementById('toast-container');
+  const toast = document.createElement('div');
+  toast.className = `toast ${type}`;
+  toast.innerHTML = `<i class="fas fa-${type==='success'?'circle-check':type==='error'?'circle-exclamation':'circle-info'}" aria-hidden="true"></i> ${msg}`;
+  container.appendChild(toast);
+  requestAnimationFrame(() => { toast.classList.add('show'); });
+  setTimeout(() => {
+    toast.classList.remove('show');
+    setTimeout(() => toast.remove(), 350);
+  }, 4000);
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  LEGACY COMPAT (used by inline handlers that still work)
+// ═══════════════════════════════════════════════════════════════
+function showSuccessToast(msg) { showToast(msg, 'success'); }
+function showMyBookings() { if(authState.isLoggedIn) openMyBookings(); else openAuth('login'); }
+
+// ═══════════════════════════════════════════════════════════════
+//  ANIMATED COUNTERS
+// ═══════════════════════════════════════════════════════════════
+function animateCounters() {
+  var counters = document.querySelectorAll('.stat-num[data-count]');
+  counters.forEach(function(counter) {
+    var target = parseInt(counter.getAttribute('data-count'));
+    var suffix = counter.getAttribute('data-suffix') || '';
+    var divide = parseInt(counter.getAttribute('data-divide')) || 1;
+    var duration = 2000;
+    var start = performance.now();
+
+    function update(now) {
+      var elapsed = now - start;
+      var progress = Math.min(elapsed / duration, 1);
+      // Ease out cubic
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var current = Math.floor(eased * target);
+      var display = divide > 1 ? Math.floor(current / divide) : current;
+      counter.textContent = display + suffix;
+      if (progress < 1) requestAnimationFrame(update);
+    }
+
+    requestAnimationFrame(update);
+  });
+}
+
+// Trigger counters when hero stats become visible
+var heroStatsEl = document.querySelector('.hero-stats');
+if (heroStatsEl) {
+  var heroObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        animateCounters();
+        heroObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  heroObserver.observe(heroStatsEl);
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  KEYBOARD NAVIGATION FOR TIME SLOTS
+// ═══════════════════════════════════════════════════════════════
+document.getElementById('timeSlots').addEventListener('keydown', function(e) {
+  if (!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)) return;
+  e.preventDefault();
+  var slots = Array.from(this.querySelectorAll('.time-slot:not(.booked)'));
+  var current = document.activeElement;
+  var idx = slots.indexOf(current);
+  if (idx === -1) return;
+  var next;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+    next = slots[idx + 1] || slots[0];
+  } else {
+    next = slots[idx - 1] || slots[slots.length - 1];
+  }
+  next.focus();
+});
+
+// ═══════════════════════════════════════════════════════════════
+//  FORM FIELD VALIDATION HELPER
+// ═══════════════════════════════════════════════════════════════
+function validateField(input, condition) {
+  if (!input.value.trim()) {
+    input.classList.remove('input-error', 'input-success');
+    return false;
+  }
+  var valid = condition(input.value.trim());
+  input.classList.toggle('input-error', !valid);
+  input.classList.toggle('input-success', valid);
+  return valid;
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  SERVICE WORKER REGISTRATION
+// ═══════════════════════════════════════════════════════════════
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('/sw.js')
+      .then(function(registration) {
+        console.log('[Schedy] Service Worker registered, scope:', registration.scope);
+      })
+      .catch(function(error) {
+        console.log('[Schedy] Service Worker registration failed:', error);
+      });
+  });
+}
+</script>
+</body>
+</html>
